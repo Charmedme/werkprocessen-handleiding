@@ -1,0 +1,191 @@
+{
+ "type": "board",
+ "title": "Het bord van Autonoom",
+ "heading": "Het bord van Autonoom",
+ "subheading": "Eén bord, van links naar rechts. Na Ready werken agents. Een mens geeft alleen de Go. Elke kaart is één item.",
+ "handover": {
+  "after": 1,
+  "title": "Overdracht",
+  "text": "De Product Owner zegt ready. Het item gaat van Refining naar Ready."
+ },
+ "numbered": true,
+ "parts": [
+  {
+   "label": "Backlog-deel: in elk werkproces gelijk (kolom 1 tot 3)",
+   "from": 0,
+   "to": 2
+  },
+  {
+   "label": "Ontwikkeldeel: alleen in Autonoom (kolom 4 tot 8)",
+   "from": 3,
+   "to": 7
+  }
+ ],
+ "columns": [
+  {
+   "name": "Backlog",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Export naar CSV",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Refining",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Inloggen met passkey",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "message-square",
+       "text": "1 open vraag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Factuur als pdf",
+     "fields": [
+      {
+       "icon": "badge-check",
+       "text": "Intake goedgekeurd"
+      }
+     ]
+    }
+   ],
+   "stop": 6
+  },
+  {
+   "name": "Building",
+   "wip": 2,
+   "cards": [
+    {
+     "title": "Filter op datum",
+     "fields": [
+      {
+       "icon": "bot",
+       "text": "Bezorg-agent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Verifying",
+   "wip": 2,
+   "cards": [
+    {
+     "title": "Sorteren op prijs",
+     "fields": [
+      {
+       "icon": "shield-check",
+       "text": "Review-agent"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Awaiting Go",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Nieuwe mailtekst",
+     "fields": [
+      {
+       "icon": "rocket",
+       "text": "Wacht op Go"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Releasing",
+   "wip": 1,
+   "cards": [
+    {
+     "title": "Lege lijst tonen",
+     "fields": [
+      {
+       "icon": "activity",
+       "text": "Wordt live gezet"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Done",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Wachtwoord vergeten",
+     "fields": [
+      {
+       "icon": "circle-check",
+       "text": "Live"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "legend": [
+  {
+   "icon": "gauge",
+   "text": "Aantal items en kolomlimiet"
+  },
+  {
+   "icon": "tag",
+   "text": "Type item"
+  },
+  {
+   "icon": "rocket",
+   "text": "Wacht op de Go"
+  },
+  {
+   "icon": "badge-check",
+   "text": "Goedgekeurd door de Product Owner"
+  },
+  {
+   "icon": "circle-check",
+   "text": "Live"
+  },
+  {
+   "icon": "message-square",
+   "text": "Open vraag"
+  },
+  {
+   "icon": "bot",
+   "text": "Agent werkt eraan"
+  },
+  {
+   "icon": "shield-check",
+   "text": "Review-agent controleert"
+  },
+  {
+   "icon": "activity",
+   "text": "Pipeline zet het live"
+  }
+ ],
+ "outside": "Niet op het bord: Tracking (feature met kind-items) en Removed.",
+ "note": "Ready heeft geen kolomlimiet, wel een verfijnstop van 6 items. Na 14 werkdagen in Ready gaat een item terug naar Refining. Done betekent: live en samengevoegd."
+}

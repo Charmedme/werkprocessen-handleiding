@@ -1,0 +1,183 @@
+{
+ "type": "board",
+ "title": "Het bord van Standaard Agile",
+ "heading": "Het bord van Standaard Agile",
+ "subheading": "Eén bord, van links naar rechts. De iteratie is een veld op de kaart. Elke kaart is één item.",
+ "handover": {
+  "after": 1,
+  "title": "Overdracht",
+  "text": "De Product Owner zegt ready. Het item gaat van Refining naar Ready."
+ },
+ "numbered": true,
+ "parts": [
+  {
+   "label": "Backlog-deel: in elk werkproces gelijk (kolom 1 tot 3)",
+   "from": 0,
+   "to": 2
+  },
+  {
+   "label": "Ontwikkeldeel: alleen in Standaard Agile (kolom 4 tot 7)",
+   "from": 3,
+   "to": 6
+  }
+ ],
+ "columns": [
+  {
+   "name": "Backlog",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Export naar CSV",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Refining",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Inloggen met passkey",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "message-square",
+       "text": "1 open vraag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Factuur als pdf",
+     "fields": [
+      {
+       "icon": "badge-check",
+       "text": "Goedgekeurd"
+      },
+      {
+       "icon": "calendar",
+       "text": "Iteratie 12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In progress",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Fout in btw-bedrag",
+     "fields": [
+      {
+       "icon": "user",
+       "text": "Daan"
+      },
+      {
+       "icon": "calendar",
+       "text": "Iteratie 12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In review",
+   "wip": 2,
+   "cards": [
+    {
+     "title": "Filter op status",
+     "fields": [
+      {
+       "icon": "eye",
+       "text": "Reviewer: Sem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Merged",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Nieuwe mailtekst",
+     "fields": [
+      {
+       "icon": "rocket",
+       "text": "Wacht op Go"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Done",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Wachtwoord vergeten",
+     "fields": [
+      {
+       "icon": "circle-check",
+       "text": "Live"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "legend": [
+  {
+   "icon": "gauge",
+   "text": "Aantal items en kolomlimiet"
+  },
+  {
+   "icon": "tag",
+   "text": "Type item"
+  },
+  {
+   "icon": "user",
+   "text": "Developer die eraan werkt"
+  },
+  {
+   "icon": "eye",
+   "text": "Reviewer"
+  },
+  {
+   "icon": "rocket",
+   "text": "Wacht op de Go"
+  },
+  {
+   "icon": "badge-check",
+   "text": "Goedgekeurd door de Product Owner"
+  },
+  {
+   "icon": "circle-check",
+   "text": "Live"
+  },
+  {
+   "icon": "message-square",
+   "text": "Open vraag"
+  },
+  {
+   "icon": "calendar",
+   "text": "Sprint of iteratie"
+  }
+ ],
+ "outside": "Niet op het bord: Removed (niet nodig, dubbel of gesplitst).",
+ "note": "Limieten: startwaarden voor 3 developers en 2 reviewers. Het ontwikkeldeel heeft twee limieten: In progress en In review. Geblokkeerd is een veld op de kaart. Done betekent: live."
+}

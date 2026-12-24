@@ -1,0 +1,95 @@
+{
+ "type": "roles",
+ "title": "Zes rollen in beeld",
+ "heading": "Zes rollen in beeld",
+ "subheading": "Eén persoon kan meer rollen hebben. De AI-agent beslist nooit zelf.",
+ "roles": {
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  },
+  "se": {
+   "name": "Developer",
+   "icon": "code",
+   "slot": "orange"
+  },
+  "test": {
+   "name": "Test Engineer",
+   "icon": "search-check",
+   "slot": "green"
+  },
+  "qa": {
+   "name": "QA Engineer",
+   "icon": "badge-check",
+   "slot": "magenta"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  }
+ },
+ "cards": [
+  {
+   "role": "po",
+   "purpose": "Beslist wat het team bouwt en in welke volgorde.",
+   "bullets": [
+    "Bevestigt het doel van een verzoek",
+    "Beantwoordt de productvragen",
+    "Zegt ready bij de overdracht"
+   ]
+  },
+  {
+   "role": "se",
+   "purpose": "Bouwt de wijziging met de tests.",
+   "bullets": [
+    "Pakt een klaar item op",
+    "Keurt het plan van de agent goed",
+    "Opent de pull request"
+   ]
+  },
+  {
+   "role": "test",
+   "purpose": "Test het product en zoekt fouten.",
+   "bullets": [
+    "Geeft de testblik bij verfijnen",
+    "Kiest welk risico een mens test",
+    "Meldt een fout als bug-item"
+   ]
+  },
+  {
+   "role": "qa",
+   "purpose": "Verbetert het proces zodat fouten wegblijven.",
+   "bullets": [
+    "Bewaakt de ready-check en de poorten",
+    "Maakt het kwaliteitsverslag",
+    "Geeft advies go of no-go"
+   ]
+  },
+  {
+   "role": "rm",
+   "purpose": "Beslist of en wanneer werk live gaat.",
+   "bullets": [
+    "Leest het releaseverslag",
+    "Geeft Go of no-go",
+    "Kiest terugdraaien als het misgaat"
+   ]
+  },
+  {
+   "role": "agent",
+   "purpose": "Bereidt voor, voert uit en controleert.",
+   "bullets": [
+    "Schrijft, bouwt en test",
+    "Verplaatst een item na een besluit",
+    "Voegt nooit zelf samen of zet live"
+   ]
+  }
+ ],
+ "per": 2
+}

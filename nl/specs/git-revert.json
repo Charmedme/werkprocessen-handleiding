@@ -1,0 +1,58 @@
+{
+ "type": "gitgraph",
+ "title": "Een revert: een nieuwe commit draait een eerdere commit terug",
+ "heading": "Een wijziging terugdraaien",
+ "subheading": "De revert is een nieuwe commit. De geschiedenis blijft staan.",
+ "branches": [
+  "main",
+  "feat-K12",
+  "revert-K12"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "start"
+  },
+  {
+   "id": "b",
+   "branch": "feat-K12",
+   "label": "K12 gebouwd"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "K12",
+   "merge": {
+    "from": "feat-K12",
+    "method": "squash",
+    "label": "pull request"
+   }
+  },
+  {
+   "id": "c",
+   "branch": "main",
+   "label": "ander item"
+  },
+  {
+   "id": "r",
+   "branch": "revert-K12",
+   "label": "K12 teruggedraaid",
+   "revert": {
+    "of": "m",
+    "label": "revert van K12"
+   }
+  },
+  {
+   "id": "n",
+   "branch": "main",
+   "label": "zonder K12",
+   "merge": {
+    "from": "revert-K12",
+    "method": "squash",
+    "label": "nieuwe pull request"
+   }
+  }
+ ],
+ "note": "De revert komt op main via een eigen pull request met een eigen review."
+}

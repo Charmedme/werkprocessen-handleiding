@@ -1,0 +1,57 @@
+{
+ "type": "gitgraph",
+ "title": "GitHub flow: één branch per wijziging, merge na review, branch weg",
+ "heading": "GitHub flow",
+ "subheading": "Eén vaste branch: main. Elke wijziging krijgt een eigen branch.",
+ "branches": [
+  "main",
+  "feat-A3",
+  "fix-A4"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "start",
+   "tag": "v7"
+  },
+  {
+   "id": "b",
+   "branch": "feat-A3",
+   "label": "A3 stap 1"
+  },
+  {
+   "id": "c",
+   "branch": "feat-A3",
+   "label": "A3 stap 2"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "A3",
+   "merge": {
+    "from": "feat-A3",
+    "method": "squash",
+    "label": "na review"
+   },
+   "tag": "v8"
+  },
+  {
+   "id": "d",
+   "branch": "fix-A4",
+   "label": "A4 fix"
+  },
+  {
+   "id": "m2",
+   "branch": "main",
+   "label": "A4",
+   "merge": {
+    "from": "fix-A4",
+    "method": "squash",
+    "label": "na review"
+   },
+   "tag": "v9"
+  }
+ ],
+ "note": "Na de merge gaat de branch weg. GitHub flow beschrijft geen aparte hotfix."
+}

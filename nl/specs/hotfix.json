@@ -1,0 +1,92 @@
+{
+ "type": "flow",
+ "title": "Een hotfix: productie is nu geraakt",
+ "heading": "Een hotfix uitbrengen",
+ "subheading": "Geen backlog-deel. De incident-eigenaar beslist. De Product Owner hoort het daarna.",
+ "roles": {
+  "sre": {
+   "name": "Incident-eigenaar",
+   "icon": "siren",
+   "slot": "magenta"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "se": {
+   "name": "Developer",
+   "icon": "code",
+   "slot": "orange"
+  },
+  "rev": {
+   "name": "Reviewer",
+   "icon": "eye",
+   "slot": "orange"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Gebruiker meldt een fout"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "sre",
+   "label": "Zegt expedite"
+  },
+  {
+   "id": "a1",
+   "role": "agent",
+   "label": "Schrijft het hotfix-item"
+  },
+  {
+   "id": "a2",
+   "role": "agent",
+   "label": "Bouwt en test fix"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "se",
+   "label": "Opent de pull request"
+  },
+  {
+   "id": "g3",
+   "kind": "gate",
+   "role": "rev",
+   "label": "Keurt goed, voegt samen in main"
+  },
+  {
+   "id": "b",
+   "role": "agent",
+   "label": "Route B: kopie naar releasebranch"
+  },
+  {
+   "id": "g4",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Geeft Go"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Fix staat live"
+  }
+ ],
+ "returns": [
+  {
+   "from": "g3",
+   "to": "a2",
+   "label": "Wijzigen"
+  }
+ ],
+ "node_w": 340
+}

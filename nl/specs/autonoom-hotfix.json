@@ -1,0 +1,85 @@
+{
+ "type": "flow",
+ "title": "Een hotfix in het autonome proces",
+ "heading": "Hotfix in Autonoom",
+ "subheading": "De agent begint direct. Twee checks van mensen: het onderzoek en de Go.",
+ "roles": {
+  "sd": {
+   "name": "Servicedesk",
+   "icon": "message-square",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  },
+  "ci": {
+   "name": "Pipeline",
+   "icon": "activity",
+   "slot": "green"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Gebruiker meldt een fout"
+  },
+  {
+   "id": "t",
+   "role": "sd",
+   "label": "Maakt de hotfix-taak"
+  },
+  {
+   "id": "o",
+   "role": "agent",
+   "label": "Onderzoekt oorzaak en impact"
+  },
+  {
+   "id": "c1",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Check 1: keurt onderzoek goed"
+  },
+  {
+   "id": "f",
+   "role": "agent",
+   "label": "Bouwt de fix"
+  },
+  {
+   "id": "v",
+   "role": "ci",
+   "label": "Checks op staging"
+  },
+  {
+   "id": "c2",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Check 2: Go op de commit"
+  },
+  {
+   "id": "m",
+   "role": "ci",
+   "label": "Voegt samen en zet live"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Fix staat live"
+  }
+ ],
+ "returns": [
+  {
+   "from": "c1",
+   "to": "o",
+   "label": "Nieuw onderzoek"
+  }
+ ],
+ "node_w": 340
+}

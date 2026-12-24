@@ -1,0 +1,48 @@
+{
+ "type": "gitgraph",
+ "title": "Squash merge: de commits van een branch worden één commit op main",
+ "heading": "Squash merge",
+ "subheading": "Alle commits van de branch worden één nieuwe commit op main.",
+ "branches": [
+  "main",
+  "feat-K12"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "start"
+  },
+  {
+   "id": "b",
+   "branch": "feat-K12",
+   "label": "stap 1"
+  },
+  {
+   "id": "c",
+   "branch": "main",
+   "label": "ander item"
+  },
+  {
+   "id": "d",
+   "branch": "feat-K12",
+   "label": "stap 2"
+  },
+  {
+   "id": "e",
+   "branch": "feat-K12",
+   "label": "test gerepareerd"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "K12 als één commit",
+   "merge": {
+    "from": "feat-K12",
+    "method": "squash",
+    "label": "pull request"
+   }
+  }
+ ],
+ "note": "Main krijgt één commit zonder tweede ouder. De drie commits van de branch staan alleen nog in de pull request."
+}

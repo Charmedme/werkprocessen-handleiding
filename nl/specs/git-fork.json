@@ -1,0 +1,56 @@
+{
+ "type": "gitgraph",
+ "title": "Werken met een fork: bijdragen via een pull request en de fork bijwerken",
+ "heading": "Een fork bijwerken en bijdragen",
+ "subheading": "Upstream is de oorspronkelijke repository. De fork is jouw kopie.",
+ "branches": [
+  "upstream-main",
+  "fork-main",
+  "fork-feat"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "upstream-main",
+   "label": "start"
+  },
+  {
+   "id": "f",
+   "branch": "fork-main",
+   "label": "kopie van start",
+   "parent": "a"
+  },
+  {
+   "id": "b",
+   "branch": "fork-feat",
+   "label": "bijdrage",
+   "parent": "f"
+  },
+  {
+   "id": "c",
+   "branch": "upstream-main",
+   "label": "nieuw in upstream"
+  },
+  {
+   "id": "s",
+   "branch": "fork-main",
+   "label": "fork bijgewerkt",
+   "merge": {
+    "from": "upstream-main",
+    "method": "merge",
+    "label": "upstream ophalen"
+   }
+  },
+  {
+   "id": "m",
+   "branch": "upstream-main",
+   "label": "bijdrage (kopie)",
+   "merge": {
+    "from": "fork-feat",
+    "method": "squash",
+    "label": "pull request"
+   }
+  }
+ ],
+ "note": "De eerste stip op fork-main is dezelfde commit als start: de fork kopieert de repository."
+}

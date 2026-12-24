@@ -1,0 +1,51 @@
+{
+ "type": "gitgraph",
+ "title": "Hotfix als main werk zonder Go bevat: eerst main, dan een kopie naar de releasebranch",
+ "heading": "Hotfix via een releasebranch",
+ "subheading": "De fix gaat eerst naar main. Daarna gaat een kopie naar een releasebranch van de productietag.",
+ "branches": [
+  "main",
+  "hotfix/K20",
+  "release/v1.4"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "in productie",
+   "tag": "v1.4"
+  },
+  {
+   "id": "b",
+   "branch": "main",
+   "label": "K12 niet vrijgegeven"
+  },
+  {
+   "id": "f",
+   "branch": "hotfix/K20",
+   "label": "test en fix"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "K20",
+   "merge": {
+    "from": "hotfix/K20",
+    "method": "squash",
+    "label": "pull request 1"
+   }
+  },
+  {
+   "id": "p",
+   "branch": "release/v1.4",
+   "label": "K20 (kopie)",
+   "parent": "a",
+   "pick": {
+    "from": "m",
+    "label": "pull request 2"
+   },
+   "tag": "v1.4.1"
+  }
+ ],
+ "note": "Pull request 2 zet de kopie op de releasebranch. Daar gaat v1.4.1 naar productie, zonder K12."
+}

@@ -1,0 +1,218 @@
+{
+ "type": "board",
+ "title": "Het bord van Scrum met AI",
+ "heading": "Het bord van Scrum met AI",
+ "subheading": "Eén bord, van links naar rechts. De Sprint Backlog bevat de items van deze sprint. Elke kaart is één item.",
+ "handover": {
+  "after": 1,
+  "title": "Overdracht",
+  "text": "De Product Owner zegt ready. Het item gaat van Refining naar Ready."
+ },
+ "numbered": true,
+ "parts": [
+  {
+   "label": "Backlog-deel: in elk werkproces gelijk (kolom 1 tot 3)",
+   "from": 0,
+   "to": 2
+  },
+  {
+   "label": "Ontwikkeldeel: alleen in Scrum met AI (kolom 4 tot 9)",
+   "from": 3,
+   "to": 8
+  }
+ ],
+ "columns": [
+  {
+   "name": "Backlog",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Export naar CSV",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Refining",
+   "wip": 5,
+   "cards": [
+    {
+     "title": "Inloggen met passkey",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "message-square",
+       "text": "1 open vraag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Factuur als pdf",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "badge-check",
+       "text": "Goedgekeurd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sprint Backlog",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Zoeken op naam",
+     "fields": [
+      {
+       "icon": "calendar",
+       "text": "Sprint 12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In progress",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Fout in btw-bedrag",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Bug"
+      },
+      {
+       "icon": "user",
+       "text": "Daan"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Blocked",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Bericht bij order",
+     "fields": [
+      {
+       "icon": "octagon-x",
+       "text": "Wacht op leverancier",
+       "strong": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In review",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Filter op status",
+     "fields": [
+      {
+       "icon": "eye",
+       "text": "Reviewer: Sem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Done",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Nieuwe mailtekst",
+     "fields": [
+      {
+       "icon": "git-pull-request",
+       "text": "Samengevoegd"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Released",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Wachtwoord vergeten",
+     "fields": [
+      {
+       "icon": "circle-check",
+       "text": "Live"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "legend": [
+  {
+   "icon": "gauge",
+   "text": "Aantal items en kolomlimiet"
+  },
+  {
+   "icon": "tag",
+   "text": "Type item"
+  },
+  {
+   "icon": "user",
+   "text": "Developer die eraan werkt"
+  },
+  {
+   "icon": "octagon-x",
+   "text": "Vlag: geblokkeerd"
+  },
+  {
+   "icon": "eye",
+   "text": "Reviewer"
+  },
+  {
+   "icon": "badge-check",
+   "text": "Goedgekeurd door de Product Owner"
+  },
+  {
+   "icon": "circle-check",
+   "text": "Live"
+  },
+  {
+   "icon": "message-square",
+   "text": "Open vraag"
+  },
+  {
+   "icon": "calendar",
+   "text": "Sprint of iteratie"
+  },
+  {
+   "icon": "git-pull-request",
+   "text": "Samengevoegd"
+  }
+ ],
+ "outside": "Niet op het bord: Removed (niet nodig, dubbel of gesplitst).",
+ "note": "Limieten: startwaarden voor een team van 3. Blocked telt mee bij In progress. Done betekent: samengevoegd. Released betekent: live."
+}

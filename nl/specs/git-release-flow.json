@@ -1,0 +1,54 @@
+{
+ "type": "gitgraph",
+ "title": "Release Flow: releasebranch per sprint, fix eerst op main en dan cherry-pick",
+ "heading": "Releasebranches (Release Flow)",
+ "subheading": "Werk gaat naar main. Per release komt er een releasebranch, die nooit terug naar main gaat.",
+ "branches": [
+  "main",
+  "topic-H2",
+  "release/M130"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "einde sprint 130"
+  },
+  {
+   "id": "r",
+   "branch": "release/M130",
+   "label": "release M130",
+   "parent": "a"
+  },
+  {
+   "id": "x",
+   "branch": "main",
+   "label": "nieuw werk"
+  },
+  {
+   "id": "b",
+   "branch": "topic-H2",
+   "label": "H2 fix"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "H2",
+   "merge": {
+    "from": "topic-H2",
+    "method": "squash",
+    "label": "pull request 1"
+   }
+  },
+  {
+   "id": "p",
+   "branch": "release/M130",
+   "label": "H2 (kopie)",
+   "pick": {
+    "from": "m",
+    "label": "pull request 2"
+   }
+  }
+ ],
+ "note": "De fix gaat eerst naar main. Daarna gaat een kopie naar de releasebranch."
+}

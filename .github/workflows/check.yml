@@ -1,0 +1,35 @@
+name: Check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Taalcheck op elke pagina (doccheck, standard)
+        run: find nl -name '*.md' -print0 | sort -z | xargs -0 python3 tools/doccheck.py --level standard
+      - name: Site bouwen
+        run: |
+          python3 tools/build_site.py --src nl --out site > build-report.json || true
+          cat build-report.json
+          python3 -c "import json, sys; r = json.load(open('build-report.json')); sys.exit('missing: %s' % r['missing'] if r['missing'] else 0)"
+      - name: Linkcheck
+        run: python3 tools/linkcheck.py site
+      - name: Tests
+        run: python3 -m unittest discover -s tests -v

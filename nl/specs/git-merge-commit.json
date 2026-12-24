@@ -1,0 +1,43 @@
+{
+ "type": "gitgraph",
+ "title": "Merge commit: alle commits van de branch blijven bestaan",
+ "heading": "Merge commit",
+ "subheading": "Alle commits van de branch blijven. Er komt één merge commit bij met twee ouders.",
+ "branches": [
+  "main",
+  "release/v1.4"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "start"
+  },
+  {
+   "id": "b",
+   "branch": "release/v1.4",
+   "label": "fix 1"
+  },
+  {
+   "id": "c",
+   "branch": "main",
+   "label": "ander werk"
+  },
+  {
+   "id": "d",
+   "branch": "release/v1.4",
+   "label": "fix 2"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "fixes erin",
+   "merge": {
+    "from": "release/v1.4",
+    "method": "merge",
+    "label": "pull request"
+   }
+  }
+ ],
+ "note": "De merge commit heeft twee ouders: de vorige commit van main en de laatste commit van de branch."
+}

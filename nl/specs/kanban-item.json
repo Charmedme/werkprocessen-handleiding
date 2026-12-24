@@ -1,0 +1,94 @@
+{
+ "type": "flow",
+ "direction": "tb",
+ "node_w": 340,
+ "title": "Eén item door Kanban, na de overdracht",
+ "heading": "Eén item door Kanban",
+ "subheading": "Na de overdracht. Op elke zeshoek beslist een mens.",
+ "roles": {
+  "se": {
+   "name": "Developer",
+   "icon": "code",
+   "slot": "orange"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "rev": {
+   "name": "Reviewer",
+   "icon": "eye",
+   "slot": "orange"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  },
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Item staat in Ready"
+  },
+  {
+   "id": "c",
+   "kind": "gate",
+   "role": "po",
+   "label": "Zet het in Next"
+  },
+  {
+   "id": "p",
+   "role": "se",
+   "label": "Pakt het item op"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "se",
+   "label": "Keurt het plan goed"
+  },
+  {
+   "id": "b",
+   "role": "agent",
+   "label": "Bouwt en test"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "se",
+   "label": "Opent de pull request"
+  },
+  {
+   "id": "r",
+   "kind": "gate",
+   "role": "rev",
+   "label": "Keurt de wijziging goed"
+  },
+  {
+   "id": "go",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Geeft Go"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Live: item is Done"
+  }
+ ],
+ "returns": [
+  {
+   "from": "r",
+   "to": "b",
+   "label": "Wijzigen"
+  }
+ ]
+}

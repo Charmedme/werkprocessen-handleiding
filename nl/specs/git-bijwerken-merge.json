@@ -1,0 +1,43 @@
+{
+ "type": "gitgraph",
+ "title": "Een branch bijwerken door main in de branch te mergen",
+ "heading": "Main in de branch mergen",
+ "subheading": "Niets wordt herschreven. De branch krijgt een merge commit.",
+ "branches": [
+  "main",
+  "feat-K12"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "start"
+  },
+  {
+   "id": "b",
+   "branch": "feat-K12",
+   "label": "stap 1"
+  },
+  {
+   "id": "c",
+   "branch": "main",
+   "label": "nieuw op main"
+  },
+  {
+   "id": "m",
+   "branch": "feat-K12",
+   "label": "main erin",
+   "merge": {
+    "from": "main",
+    "method": "merge",
+    "label": "bijwerken"
+   }
+  },
+  {
+   "id": "d",
+   "branch": "feat-K12",
+   "label": "stap 2"
+  }
+ ],
+ "note": "Een gewone push is genoeg. Dit past ook als de pull request al open staat."
+}

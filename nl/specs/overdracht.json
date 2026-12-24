@@ -1,0 +1,60 @@
+{
+ "type": "flow",
+ "direction": "tb",
+ "node_w": 340,
+ "title": "De overdracht: van verfijnd item naar Ready",
+ "heading": "De overdracht naar ontwikkeling",
+ "subheading": "Eén stap in elk werkproces. De Product Owner zegt ready.",
+ "roles": {
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Item is verfijnd"
+  },
+  {
+   "id": "c",
+   "role": "agent",
+   "label": "Draait de ready-check"
+  },
+  {
+   "id": "t",
+   "role": "agent",
+   "label": "Toont tekst en uitslag"
+  },
+  {
+   "id": "g",
+   "kind": "gate",
+   "role": "po",
+   "label": "Zegt ready"
+  },
+  {
+   "id": "w",
+   "role": "agent",
+   "label": "Schrijft de overdracht"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Item staat in Ready"
+  }
+ ],
+ "returns": [
+  {
+   "from": "g",
+   "to": "t",
+   "label": "Wijzigen"
+  }
+ ]
+}

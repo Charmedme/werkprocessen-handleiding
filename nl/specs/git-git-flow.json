@@ -1,0 +1,70 @@
+{
+ "type": "gitgraph",
+ "title": "Git flow: develop, feature- en releasebranches, merge commits",
+ "heading": "Git flow",
+ "subheading": "Twee vaste branches: main en develop. Elke samenvoeging is een merge commit.",
+ "branches": [
+  "main",
+  "develop",
+  "feature-S5",
+  "release-1.1"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "versie 1.0",
+   "tag": "1.0"
+  },
+  {
+   "id": "d",
+   "branch": "develop",
+   "label": "werk",
+   "parent": "a"
+  },
+  {
+   "id": "b",
+   "branch": "feature-S5",
+   "label": "S5",
+   "parent": "d"
+  },
+  {
+   "id": "c",
+   "branch": "develop",
+   "label": "S5 erin",
+   "merge": {
+    "from": "feature-S5",
+    "method": "merge",
+    "label": "feature klaar"
+   }
+  },
+  {
+   "id": "r",
+   "branch": "release-1.1",
+   "label": "versie 1.1 klaar",
+   "parent": "c"
+  },
+  {
+   "id": "m",
+   "branch": "main",
+   "label": "release 1.1",
+   "merge": {
+    "from": "release-1.1",
+    "method": "merge",
+    "label": "release"
+   },
+   "tag": "1.1"
+  },
+  {
+   "id": "e",
+   "branch": "develop",
+   "label": "release terug",
+   "merge": {
+    "from": "release-1.1",
+    "method": "merge",
+    "label": "naar develop"
+   }
+  }
+ ],
+ "note": "Een hotfix staat niet in deze tekening. Hoe een hotfix gaat, staat in de tabel onder de tekening."
+}

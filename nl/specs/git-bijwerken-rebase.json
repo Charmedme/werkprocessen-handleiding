@@ -1,0 +1,35 @@
+{
+ "type": "gitgraph",
+ "title": "Een branch bijwerken met een rebase op main",
+ "heading": "De branch rebasen op main",
+ "subheading": "De commits van de branch worden nieuwe commits na de laatste commit van main.",
+ "branches": [
+  "main",
+  "feat-K12"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "start"
+  },
+  {
+   "id": "b",
+   "branch": "feat-K12",
+   "label": "stap 1 (oud)",
+   "old": true
+  },
+  {
+   "id": "c",
+   "branch": "main",
+   "label": "nieuw op main"
+  },
+  {
+   "id": "n",
+   "branch": "feat-K12",
+   "label": "stap 1 (nieuw)",
+   "parent": "c"
+  }
+ ],
+ "note": "Alleen voor een eigen branch die nog niet gepusht is. De oude commit valt weg."
+}

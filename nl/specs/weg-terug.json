@@ -1,0 +1,54 @@
+{
+ "type": "flow",
+ "direction": "tb",
+ "title": "De weg terug: development vindt een gat in het item",
+ "heading": "De weg terug",
+ "subheading": "Altijd naar Refining. De Product Owner keurt opnieuw goed.",
+ "roles": {
+  "se": {
+   "name": "Developer",
+   "icon": "code",
+   "slot": "orange"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Gat in het item"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "se",
+   "label": "Stuurt het item terug"
+  },
+  {
+   "id": "a",
+   "role": "agent",
+   "label": "Past het item aan"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "po",
+   "label": "Zegt opnieuw ready"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Weer in Ready"
+  }
+ ],
+ "node_w": 340
+}

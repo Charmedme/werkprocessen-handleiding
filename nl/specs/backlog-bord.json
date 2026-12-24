@@ -1,0 +1,105 @@
+{
+ "type": "board",
+ "title": "Het backlog-deel van het bord",
+ "heading": "Het backlog-deel van het bord",
+ "subheading": "De eerste drie kolommen van het ene bord van je team. Elke kaart is één item.",
+ "handover": {
+  "after": 1,
+  "title": "Overdracht",
+  "text": "De Product Owner zegt ready. Het item gaat van Refining naar Ready."
+ },
+ "numbered": true,
+ "parts": [
+  {
+   "label": "Backlog-deel: in elk werkproces gelijk",
+   "from": 0,
+   "to": 2
+  }
+ ],
+ "columns": [
+  {
+   "name": "Backlog",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Export naar CSV",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      }
+     ]
+    },
+    {
+     "title": "Fout in btw-bedrag",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Bug"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Refining",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Inloggen met passkey",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "message-square",
+       "text": "1 open vraag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Factuur als pdf",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "badge-check",
+       "text": "Goedgekeurd"
+      }
+     ]
+    }
+   ],
+   "stop": 3
+  }
+ ],
+ "continues": "Daarna volgt het ontwikkeldeel. Dat verschilt per werkproces.",
+ "outside": "Niet op het bord: Removed (niet nodig, dubbel of gesplitst).",
+ "note": "Voorbeeld met de limieten van Kanban. De kolommen zijn in elk werkproces gelijk, de limieten niet.",
+ "legend": [
+  {
+   "icon": "gauge",
+   "text": "Aantal items en kolomlimiet"
+  },
+  {
+   "icon": "tag",
+   "text": "Type item"
+  },
+  {
+   "icon": "message-square",
+   "text": "Open vraag"
+  },
+  {
+   "icon": "badge-check",
+   "text": "Goedgekeurd door de Product Owner"
+  }
+ ]
+}

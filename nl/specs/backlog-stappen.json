@@ -1,0 +1,77 @@
+{
+ "type": "flow",
+ "title": "Het backlog-deel: van verzoek tot klaar item",
+ "heading": "Van verzoek tot klaar item",
+ "subheading": "In elk werkproces gelijk. De Product Owner beslist op de zeshoeken.",
+ "roles": {
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Er komt een verzoek"
+  },
+  {
+   "id": "a1",
+   "role": "agent",
+   "label": "Noteert het verzoek"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "po",
+   "label": "Bevestigt doel en route"
+  },
+  {
+   "id": "a2",
+   "role": "agent",
+   "label": "Zoekt de feiten op"
+  },
+  {
+   "id": "a3",
+   "role": "agent",
+   "label": "Schrijft het item"
+  },
+  {
+   "id": "a4",
+   "role": "agent",
+   "label": "Verfijnt het item"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "po",
+   "label": "Beantwoordt open vragen",
+   "optional": true
+  },
+  {
+   "id": "g3",
+   "kind": "gate",
+   "role": "po",
+   "label": "Zegt ready"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Item staat in Ready"
+  }
+ ],
+ "returns": [
+  {
+   "from": "g3",
+   "to": "a4",
+   "label": "Wijzigen"
+  }
+ ],
+ "node_w": 340
+}

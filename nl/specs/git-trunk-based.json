@@ -1,0 +1,56 @@
+{
+ "type": "gitgraph",
+ "title": "Trunk-based: korte branches, squash naar main, tag bij de Go",
+ "heading": "Trunk-based",
+ "subheading": "Korte branches van main. Elk item komt via een pull request terug.",
+ "branches": [
+  "main",
+  "feat-K12",
+  "fix-K20"
+ ],
+ "commits": [
+  {
+   "id": "a",
+   "branch": "main",
+   "label": "in productie",
+   "tag": "v1.4"
+  },
+  {
+   "id": "b",
+   "branch": "feat-K12",
+   "label": "K12 stap 1"
+  },
+  {
+   "id": "d",
+   "branch": "fix-K20",
+   "label": "K20 test en fix"
+  },
+  {
+   "id": "c",
+   "branch": "feat-K12",
+   "label": "K12 stap 2"
+  },
+  {
+   "id": "m1",
+   "branch": "main",
+   "label": "K20",
+   "merge": {
+    "from": "fix-K20",
+    "method": "squash",
+    "label": "pull request"
+   }
+  },
+  {
+   "id": "m2",
+   "branch": "main",
+   "label": "K12",
+   "merge": {
+    "from": "feat-K12",
+    "method": "squash",
+    "label": "pull request"
+   },
+   "tag": "v1.5"
+  }
+ ],
+ "note": "Een feature en een bug volgen dezelfde weg. De pipeline zet de tag na de Go: het akkoord van een mens voor productie."
+}

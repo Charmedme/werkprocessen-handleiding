@@ -1,0 +1,76 @@
+{
+ "type": "flow",
+ "direction": "tb",
+ "node_w": 340,
+ "title": "Eén item door het autonome proces",
+ "heading": "Eén item door het autonome proces",
+ "subheading": "Een mens beslist alleen bij de intake en bij de Go.",
+ "roles": {
+  "aanvrager": {
+   "name": "Aanvrager",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "revagent": {
+   "name": "Review-agent",
+   "icon": "shield-check",
+   "slot": "slate"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Er komt een verzoek"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "aanvrager",
+   "label": "Keurt de intake goed"
+  },
+  {
+   "id": "p",
+   "role": "agent",
+   "label": "Pakt het item op"
+  },
+  {
+   "id": "b",
+   "role": "agent",
+   "label": "Bouwt en test"
+  },
+  {
+   "id": "c",
+   "role": "revagent",
+   "label": "Controleert met verse blik"
+  },
+  {
+   "id": "go",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Geeft Go"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Live: item is Done"
+  }
+ ],
+ "returns": [
+  {
+   "from": "c",
+   "to": "b",
+   "label": "Fout gevonden"
+  }
+ ]
+}

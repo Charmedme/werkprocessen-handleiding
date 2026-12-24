@@ -1,0 +1,110 @@
+{
+ "type": "flow",
+ "title": "Eén item van verzoek tot productie, met elk beslismoment",
+ "heading": "Eén item van verzoek tot productie",
+ "subheading": "De AI-agent doet het werk. Op elke zeshoek beslist een mens.",
+ "roles": {
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "se": {
+   "name": "Developer",
+   "icon": "code",
+   "slot": "orange"
+  },
+  "rev": {
+   "name": "Reviewer",
+   "icon": "eye",
+   "slot": "orange"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Er komt een verzoek"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "po",
+   "label": "Bevestigt doel en route"
+  },
+  {
+   "id": "a1",
+   "role": "agent",
+   "label": "Schrijft en verfijnt item"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "po",
+   "label": "Zegt ready",
+   "arrow": "Overdracht"
+  },
+  {
+   "id": "p",
+   "role": "se",
+   "label": "Pakt het item op"
+  },
+  {
+   "id": "g3",
+   "kind": "gate",
+   "role": "se",
+   "label": "Keurt het plan goed"
+  },
+  {
+   "id": "a2",
+   "role": "agent",
+   "label": "Bouwt en test"
+  },
+  {
+   "id": "g4",
+   "kind": "gate",
+   "role": "se",
+   "label": "Opent de pull request"
+  },
+  {
+   "id": "g5",
+   "kind": "gate",
+   "role": "rev",
+   "label": "Keurt de wijziging goed"
+  },
+  {
+   "id": "g6",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Geeft Go"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Live: het team leert"
+  }
+ ],
+ "returns": [
+  {
+   "from": "g2",
+   "to": "a1",
+   "label": "Wijzigen"
+  },
+  {
+   "from": "g5",
+   "to": "a2",
+   "label": "Wijzigen"
+  }
+ ],
+ "node_w": 340
+}

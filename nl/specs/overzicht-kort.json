@@ -1,0 +1,71 @@
+{
+ "type": "flow",
+ "direction": "tb",
+ "node_w": 340,
+ "title": "Het grote plaatje: van verzoek tot productie",
+ "heading": "Van verzoek tot productie",
+ "subheading": "Het begin en de overdracht zijn in elk werkproces gelijk.",
+ "roles": {
+  "po": {
+   "name": "Product Owner",
+   "icon": "clipboard-list",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  },
+  "se": {
+   "name": "Developer",
+   "icon": "code",
+   "slot": "orange"
+  },
+  "rm": {
+   "name": "Release Manager",
+   "icon": "rocket",
+   "slot": "amber"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Er komt een verzoek"
+  },
+  {
+   "id": "g0",
+   "kind": "gate",
+   "role": "po",
+   "label": "Bevestigt doel en route"
+  },
+  {
+   "id": "a",
+   "role": "agent",
+   "label": "Maakt het item klaar"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "po",
+   "label": "Zegt ready",
+   "arrow": "Overdracht"
+  },
+  {
+   "id": "b",
+   "role": "se",
+   "label": "Bouwt in het ontwikkeldeel"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "rm",
+   "label": "Geeft Go voor productie"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Live: het team leert"
+  }
+ ]
+}

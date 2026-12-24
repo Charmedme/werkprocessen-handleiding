@@ -1,0 +1,233 @@
+{
+ "type": "board",
+ "title": "Het bord van Kanban",
+ "heading": "Het bord van Kanban",
+ "subheading": "Eén bord, van links naar rechts. Next is de belofte van het team. Elke kaart is één item.",
+ "handover": {
+  "after": 1,
+  "title": "Overdracht",
+  "text": "De Product Owner zegt ready. Het item gaat van Refining naar Ready."
+ },
+ "numbered": true,
+ "parts": [
+  {
+   "label": "Backlog-deel: in elk werkproces gelijk (kolom 1 tot 3)",
+   "from": 0,
+   "to": 2
+  },
+  {
+   "label": "Ontwikkeldeel: alleen in Kanban (kolom 4 tot 8)",
+   "from": 3,
+   "to": 7
+  }
+ ],
+ "columns": [
+  {
+   "name": "Backlog",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Export naar CSV",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Refining",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Inloggen met passkey",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "message-square",
+       "text": "1 open vraag"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Factuur als pdf",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "badge-check",
+       "text": "Goedgekeurd"
+      }
+     ]
+    }
+   ],
+   "stop": 3
+  },
+  {
+   "name": "Next",
+   "wip": 3,
+   "cards": [
+    {
+     "title": "Zoeken op naam",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "flag",
+       "text": "Standaard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In progress",
+   "wip": 4,
+   "cards": [
+    {
+     "title": "Fout in btw-bedrag",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Bug"
+      },
+      {
+       "icon": "user",
+       "text": "Daan"
+      },
+      {
+       "icon": "clock",
+       "text": "3 dagen hier"
+      }
+     ]
+    },
+    {
+     "title": "Bericht bij order",
+     "fields": [
+      {
+       "icon": "tag",
+       "text": "Story"
+      },
+      {
+       "icon": "user",
+       "text": "Ayla"
+      },
+      {
+       "icon": "octagon-x",
+       "text": "Geblokkeerd",
+       "strong": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "In review",
+   "wip": 2,
+   "cards": [
+    {
+     "title": "Filter op status",
+     "fields": [
+      {
+       "icon": "eye",
+       "text": "Reviewer: Sem"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ready to release",
+   "wip": 2,
+   "cards": [
+    {
+     "title": "Nieuwe mailtekst",
+     "fields": [
+      {
+       "icon": "rocket",
+       "text": "Wacht op Go"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Done",
+   "wip": null,
+   "cards": [
+    {
+     "title": "Wachtwoord vergeten",
+     "fields": [
+      {
+       "icon": "circle-check",
+       "text": "Live sinds dinsdag"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "legend": [
+  {
+   "icon": "gauge",
+   "text": "Aantal items en kolomlimiet"
+  },
+  {
+   "icon": "tag",
+   "text": "Type item"
+  },
+  {
+   "icon": "user",
+   "text": "Developer die eraan werkt"
+  },
+  {
+   "icon": "clock",
+   "text": "Tijd in deze kolom"
+  },
+  {
+   "icon": "octagon-x",
+   "text": "Vlag: geblokkeerd"
+  },
+  {
+   "icon": "eye",
+   "text": "Reviewer"
+  },
+  {
+   "icon": "rocket",
+   "text": "Wacht op de Go"
+  },
+  {
+   "icon": "badge-check",
+   "text": "Goedgekeurd door de Product Owner"
+  },
+  {
+   "icon": "circle-check",
+   "text": "Live"
+  },
+  {
+   "icon": "message-square",
+   "text": "Open vraag"
+  },
+  {
+   "icon": "flag",
+   "text": "Klasse van service"
+  }
+ ],
+ "outside": "Niet op het bord: Removed (niet nodig, dubbel of gesplitst).",
+ "note": "Limieten: startwaarden voor een team van 3. Ready heeft geen kolomlimiet, wel een verfijnstop van 3 items. Done betekent: live."
+}

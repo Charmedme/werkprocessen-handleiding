@@ -1,0 +1,84 @@
+{
+ "type": "flow",
+ "title": "De wizard /setup in acht schermen",
+ "heading": "De wizard in acht schermen",
+ "subheading": "Op elk scherm neemt ok alle aanbevolen antwoorden over.",
+ "roles": {
+  "jij": {
+   "name": "Jij",
+   "icon": "user",
+   "slot": "blue"
+  },
+  "agent": {
+   "name": "AI-agent",
+   "icon": "bot",
+   "slot": "slate"
+  }
+ },
+ "steps": [
+  {
+   "id": "s",
+   "kind": "start",
+   "label": "Je start de wizard"
+  },
+  {
+   "id": "a1",
+   "role": "agent",
+   "label": "Vindt de feiten"
+  },
+  {
+   "id": "g1",
+   "kind": "gate",
+   "role": "jij",
+   "label": "Kiest je rol"
+  },
+  {
+   "id": "g2",
+   "kind": "gate",
+   "role": "jij",
+   "label": "Kiest het werkproces"
+  },
+  {
+   "id": "g3",
+   "kind": "gate",
+   "role": "jij",
+   "label": "Kiest de werkwijze"
+  },
+  {
+   "id": "g4",
+   "kind": "gate",
+   "role": "jij",
+   "label": "Kiest de harde checks"
+  },
+  {
+   "id": "g5",
+   "kind": "gate",
+   "role": "jij",
+   "label": "Kiest de vangrails"
+  },
+  {
+   "id": "g6",
+   "kind": "gate",
+   "role": "jij",
+   "label": "Keurt de lijst goed"
+  },
+  {
+   "id": "a2",
+   "role": "agent",
+   "label": "Schrijft en controleert"
+  },
+  {
+   "id": "e",
+   "kind": "end",
+   "label": "Project is ingericht"
+  }
+ ],
+ "returns": [
+  {
+   "from": "g6",
+   "to": "g2",
+   "label": "Wijzigen"
+  }
+ ],
+ "node_w": 340
+}
