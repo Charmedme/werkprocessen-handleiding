@@ -112,7 +112,7 @@ nav.side h2{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color
 nav.side ul{list-style:none;margin:0;padding:0}
 nav.side li a{display:block;padding:4px 10px;border-radius:8px;text-decoration:none;color:var(--text);font-size:.92rem;line-height:1.35}
 nav.side li a:hover{background:var(--surface)}
-nav.side li a[aria-current]{background:var(--accent-fill);color:var(--text);font-weight:650;box-shadow:inset 3px 0 0 var(--accent);border-radius:0 8px 8px 0}
+nav.side li a[aria-current]{background:var(--accent-fill);color:var(--text);font-weight:650}
 nav.side li.sub a{padding-left:22px;font-size:.88rem}
 .search{width:100%;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit;font-size:.9rem}
 .navtoggle{display:none}
