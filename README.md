@@ -16,7 +16,8 @@ De handleiding staat als website op GitHub Pages: <https://charmedme.github.io/w
 | `tools/linkcheck.py` | Het script dat elke link in de website controleert. |
 | `tools/doccheck.py` | Het script dat de taal controleert. Dit is een kopie. De bron staat in de repository maikelsoft-skills. |
 | `tools/diagrams/` | Het script dat de diagrammen maakt. |
-| `tests/` | De tests van `linkcheck.py`. |
+| `tests/` | De tests van `linkcheck.py` en van het script dat de diagrammen maakt. |
+| `ontwerp/` | De ontwerpen van de vijf werkprocessen in het Engels. De handleiding is op deze ontwerpen gebaseerd. Zie [ontwerp/README.md](ontwerp/README.md). |
 | `.github/workflows/` | De stappen die GitHub uitvoert bij een wijziging. |
 
 ## Wat je nodig hebt

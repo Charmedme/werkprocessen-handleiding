@@ -1,0 +1,6 @@
+GitHub plan facts, fetched 2026-12-20 (no page dates shown):
+- about-rulesets: "for customers on GitHub Team and GitHub Enterprise plans." Nothing on Free or Pro.
+- githubs-plans: Pro and Team list "Protected branches" under "Advanced tools and insights in private repositories"; Enterprise lists "repository rules"; Free: "unlimited public repositories with a full feature set, ... private repositories with a limited feature set."
+- about-protected-branches: branch restrictions in public repos of a Free organization, and in all repos of Team or Enterprise Cloud organizations.
+Design rule: do not promise rulesets on Free or Pro. The wizard uses a ruleset where step 1 reads it back as available (Team/Enterprise); otherwise classic branch protection (public repos: Free; private repos: Pro or Team); otherwise the check is SOFT and the wizard says so. Availability is always read back live, never assumed.
+Sources: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets ; https://docs.github.com/en/get-started/learning-about-github/githubs-plans ; https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches

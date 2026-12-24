@@ -1,0 +1,3582 @@
+{
+  "process": "agile",
+  "title": "Standard Agile (light default): iterations, a backlog, and continuous delivery, with AI agents and a person at each decision",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Manifesto for Agile Software Development",
+      "url": "https://agilemanifesto.org/",
+      "date": "2001"
+    },
+    {
+      "id": "S2",
+      "title": "Principles behind the Agile Manifesto",
+      "url": "https://agilemanifesto.org/principles.html",
+      "date": "2001"
+    },
+    {
+      "id": "S3",
+      "title": "Agile Alliance, Agile 101",
+      "url": "https://www.agilealliance.org/agile101/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S4",
+      "title": "Agile Alliance glossary: Iteration",
+      "url": "https://www.agilealliance.org/glossary/iteration/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S5",
+      "title": "Agile Alliance glossary: Backlog",
+      "url": "https://www.agilealliance.org/glossary/backlog/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S6",
+      "title": "Agile Alliance glossary: Definition of Done",
+      "url": "https://www.agilealliance.org/glossary/definition-of-done/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S7",
+      "title": "Agile Alliance glossary: Definition of Ready",
+      "url": "https://www.agilealliance.org/glossary/definition-of-ready/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S8",
+      "title": "Agile Alliance glossary: Velocity",
+      "url": "https://www.agilealliance.org/glossary/velocity/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S9",
+      "title": "Agile Alliance glossary: Timebox",
+      "url": "https://www.agilealliance.org/glossary/timebox/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S10",
+      "title": "Agile Alliance glossary: Extreme Programming (XP)",
+      "url": "https://www.agilealliance.org/glossary/xp/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S11",
+      "title": "Agile Alliance glossary: INVEST",
+      "url": "https://www.agilealliance.org/glossary/invest/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S12",
+      "title": "The Kanban Guide v2025.5 (Vacanti, Coleman)",
+      "url": "https://kanbanguides.org/the-kanban-guide/2025.5",
+      "date": "2025-05-01"
+    },
+    {
+      "id": "S13",
+      "title": "The Scrum Guide (Schwaber, Sutherland), contrast only",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "date": "2020-11"
+    },
+    {
+      "id": "S14",
+      "title": "Martin Fowler, Continuous Delivery",
+      "url": "https://martinfowler.com/bliki/ContinuousDelivery.html",
+      "date": "2014-08-12"
+    },
+    {
+      "id": "S15",
+      "title": "DORA, software delivery metrics",
+      "url": "https://dora.dev/guides/dora-metrics/",
+      "date": "2026-01-05"
+    },
+    {
+      "id": "S16",
+      "title": "DORA capability: Continuous delivery",
+      "url": "https://dora.dev/capabilities/continuous-delivery/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S18",
+      "title": "DORA capability: Work in process limits",
+      "url": "https://dora.dev/capabilities/wip-limits/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S19",
+      "title": "DORA capability: Working in small batches",
+      "url": "https://dora.dev/capabilities/working-in-small-batches/",
+      "date": "2025-12-08"
+    },
+    {
+      "id": "S20",
+      "title": "DORA capability: Streamlining change approval",
+      "url": "https://dora.dev/capabilities/streamlining-change-approval/",
+      "date": "2025-10-30"
+    },
+    {
+      "id": "S22",
+      "title": "Faros AI, The AI Productivity Paradox Report 2025 (vendor, correlational)",
+      "url": "https://www.faros.ai/blog/ai-productivity-paradox-report-2025",
+      "date": "2025-07-23"
+    },
+    {
+      "id": "S23",
+      "title": "J. D. C. Little, A Proof for the Queuing Formula L = lambda W, Operations Research 9(3)",
+      "url": "https://ideas.repec.org/a/inm/oropre/v9y1961i3p383-387.html",
+      "date": "1961-06"
+    },
+    {
+      "id": "S24",
+      "title": "Claude Code Docs, Best practices",
+      "url": "https://code.claude.com/docs/en/best-practices",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S25",
+      "title": "Claude Code Docs, Hooks reference",
+      "url": "https://code.claude.com/docs/en/hooks.md",
+      "date": "read 2026-12-19 (Claude Code 2.1.353)"
+    },
+    {
+      "id": "S26",
+      "title": "Claude Code Docs, Configure permissions; Permission modes",
+      "url": "https://code.claude.com/docs/en/permissions.md",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S27",
+      "title": "Claude Code Docs, Tools reference (AskUserQuestion behavior)",
+      "url": "https://code.claude.com/docs/en/tools-reference.md",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S28",
+      "title": "Claude Code Docs, Subagents",
+      "url": "https://code.claude.com/docs/en/sub-agents.md",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S29",
+      "title": "GitHub Docs, Available rules for rulesets",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S30",
+      "title": "GitHub Docs, About protected branches",
+      "url": "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S31",
+      "title": "GitHub Docs, About code owners",
+      "url": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S32",
+      "title": "GitHub Docs, Managing environments for deployment",
+      "url": "https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-deployments/managing-environments-for-deployment",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S33",
+      "title": "GitLab Docs, Merge request approval rules",
+      "url": "https://docs.gitlab.com/ee/user/project/merge_requests/approvals/rules.html",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S34",
+      "title": "GitLab Docs, Deployment approvals",
+      "url": "https://docs.gitlab.com/ci/environments/deployment_approvals/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S35",
+      "title": "Microsoft Learn, Set and manage branch policies",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/repos/git/branch-policies?view=azure-devops",
+      "date": "2026-11-09"
+    },
+    {
+      "id": "S36",
+      "title": "Microsoft Learn, Pipeline deployment approvals",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/process/approvals?view=azure-devops",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "S37",
+      "title": "Atlassian, Configure advanced work item workflows (conditions, validators)",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/configure-advanced-issue-workflows/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S38",
+      "title": "Atlassian, Configure columns (Jira Software Cloud)",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/configure-columns/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S39",
+      "title": "Atlassian, What is a simplified Jira workflow?",
+      "url": "https://support.atlassian.com/jira-software-cloud/docs/what-is-a-simplified-jira-workflow/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S40",
+      "title": "Atlassian, Default statuses, priorities and resolutions",
+      "url": "https://support.atlassian.com/jira-cloud-administration/docs/what-are-issue-statuses-priorities-and-resolutions/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S41",
+      "title": "Microsoft Learn, Default processes and process templates",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/choose-process?view=azure-devops",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "S42",
+      "title": "Microsoft Learn, Agile workflow in Azure Boards",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/boards/work-items/guidance/agile-process-workflow?view=azure-devops",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "S43",
+      "title": "Microsoft Learn, How workflow category states are used",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/boards/work-items/workflow-and-state-categories?view=azure-devops",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "S44",
+      "title": "Microsoft Learn, Set WIP limits in Azure Boards",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/boards/boards/wip-limits?view=azure-devops",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "S45",
+      "title": "Microsoft Learn, Add a custom rule to a work item type",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/organizations/settings/work/custom-rules?view=azure-devops",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "S46",
+      "title": "GitHub Docs, Using the built-in automations (Projects)",
+      "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/automating-your-project/using-the-built-in-automations",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S47",
+      "title": "GitHub Docs, About iteration fields",
+      "url": "https://docs.github.com/en/issues/planning-and-tracking-with-projects/understanding-fields/about-iteration-fields",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S48",
+      "title": "GitHub Community, Public preview: Issue statuses (maintainer post; preview)",
+      "url": "https://github.com/orgs/community/discussions/212171",
+      "date": "2026-11-05"
+    },
+    {
+      "id": "S49",
+      "title": "GitLab Docs, Status (work items)",
+      "url": "https://docs.gitlab.com/ee/user/work_items/status.html",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S50",
+      "title": "GitLab Docs, Iterations",
+      "url": "https://docs.gitlab.com/ee/user/group/iterations/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S52",
+      "title": "Linear Docs, Use cycles",
+      "url": "https://linear.app/docs/use-cycles",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S54",
+      "title": "Linear Docs, Issue status (search-engine summary only; verify at setup)",
+      "url": "https://linear.app/docs/configuring-workflows",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S55",
+      "title": "Linear Docs, Assign and delegate issues",
+      "url": "https://linear.app/docs/assigning-issues.md",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S56",
+      "title": "Linear Docs, GitHub integration (PR automations)",
+      "url": "https://linear.app/docs/github.md",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S57",
+      "title": "GitHub Docs, Review Copilot pull requests",
+      "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/review-copilot-prs",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S58",
+      "title": "METR, Early-2025 AI and experienced open-source developers (RCT, n=16)",
+      "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+      "date": "2025-07-10"
+    },
+    {
+      "id": "S60",
+      "title": "Dyba, Dingsoyr, Empirical studies of agile software development: a systematic review",
+      "url": "https://ntnu.no/wiki/download/attachments/78978214/TorgeirDings%C3%B8yr_EmpiricalStudiesOfAgileSoftwareDevelopment.pdf",
+      "date": "2008"
+    },
+    {
+      "id": "S61",
+      "title": "Verwijs, Russo, A Theory of Scrum Team Effectiveness (arXiv 2105.12439 v3, observational)",
+      "url": "https://arxiv.org/abs/2105.12439",
+      "date": "2022-04-27"
+    },
+    {
+      "id": "S62",
+      "title": "Internal plan: one workflow /flow (plan-final-v2: stages, step vocabulary, way of working, release)",
+      "url": "internal note, not published: round2/plans/plan-final-v2.md",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "S63",
+      "title": "Internal plan: revision v3, the two grills",
+      "url": "internal note, not published: round2/plans/plan-v3-grill.md",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "S64",
+      "title": "Internal: plugin fit (what the plugins do today; file:line evidence)",
+      "url": "internal note, not published: processes/_fit/plugin-fit.md",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "S65",
+      "title": "Hodgson, Your AI agents can deliver; Scrum is what governs them (OPINION)",
+      "url": "https://www.scrum.org/resources/blog/your-ai-agents-can-deliver-scrum-what-governs-them",
+      "date": "2026-10-02"
+    },
+    {
+      "id": "S66",
+      "title": "DORA capability: Visual management",
+      "url": "https://dora.dev/capabilities/visual-management/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S67",
+      "title": "Microsoft Learn, Expedite work using swimlanes",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/boards/boards/expedite-work?view=azure-devops",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "S68",
+      "title": "Claude Code Docs, Settings reference",
+      "url": "https://code.claude.com/docs/en/settings-reference.md",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "BP1",
+      "title": "Schwaber, Sutherland, The Scrum Guide (refinement; ready for selection; Product Owner is one person and may delegate)",
+      "url": "https://scrumguides.org/scrum-guide.html",
+      "date": "2020-11"
+    },
+    {
+      "id": "BP2",
+      "title": "Kanban University, The Official Guide to the Kanban Method v2.1 (glossary: Replenishment, Commitment Point, Options)",
+      "url": "local copy processes/kanban/dl/ku.pdf; https://kanban.university/kanban-guide/",
+      "date": "2026-11"
+    },
+    {
+      "id": "BP3",
+      "title": "Repository: shared/refine.md (Ready: 4 conditions; steps 1-6; at most 3 rounds), shared/po-questions.md, product-flow backlog-push SKILL.md (steps 4-6)",
+      "url": "https://github.com/Charmedme/maikelsoft-skills/blob/main/shared/refine.md",
+      "date": "2026-12-19 (commit 5cd3600)"
+    },
+    {
+      "id": "BP4",
+      "title": "Scratchpad: processes/common/backlog-process.md, handover.md, roles.md (the shared front of the 5 work processes)",
+      "url": "../common/backlog-process.md ; ../common/handover.md ; ../common/roles.md",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "BP5",
+      "title": "Agile Alliance glossary, Three Amigos; Matt Wynne, Introducing Example Mapping (2015-12-08)",
+      "url": "https://agilealliance.org/glossary/three-amigos/ ; https://cucumber.io/blog/bdd/example-mapping-introduction/",
+      "date": "read 2026-12-19"
+    },
+    {
+      "id": "BP6",
+      "title": "Mountain Goat Software, The Dangers of a Definition of Ready; Agile Alliance glossary, Definition of Ready",
+      "url": "https://www.mountaingoatsoftware.com/blog/the-dangers-of-a-definition-of-ready ; https://agilealliance.org/glossary/definition-of-ready/",
+      "date": "2023-06-28; read 2026-12-19"
+    },
+    {
+      "id": "GIT",
+      "title": "Internal: git rules of round 3: owner decisions D4-D8 (processes/common/decisions-round3.md, 2026-12-20); git research round 2 with sources S1-S41 and quotes (processes/git/git-research-2.md); git rules R1-R7 (processes/git/git-flows.md)",
+      "url": "../common/decisions-round3.md ; ../git/git-research-2.md ; ../git/git-flows.md",
+      "date": "2026-12-20"
+    }
+  ],
+  "roles": [
+    {
+      "id": "po",
+      "name": "Product Owner (the customer voice; one named person)",
+      "accountable_for": [
+        "backlog order (rank)",
+        "exact item text at Ready, and the push",
+        "park, remove, or stop an item",
+        "outcome at the iteration review",
+        "which Learn finding becomes an item"
+      ],
+      "human_only": true,
+      "deputy": "a named PO deputy (setup A1) answers each PO stop while 'PO absent' is set in ## Process; records read '<deputy> for PO'; without a deputy PO stops wait and E1 keeps the rank (TEST-FIX: C9; DEFAULT)",
+      "catalogue": "product-owner"
+    },
+    {
+      "id": "dev",
+      "name": "Developer (a named person; assignee of agent work)",
+      "accountable_for": [
+        "selection at iteration planning",
+        "pull",
+        "plan gate and final gate",
+        "the work that an agent does for this person"
+      ],
+      "human_only": true,
+      "catalogue": "software-engineer"
+    },
+    {
+      "id": "reviewer",
+      "name": "Reviewer (a Developer who is not the PR author)",
+      "accountable_for": [
+        "approve or reject the pull request",
+        "merge after approval"
+      ],
+      "human_only": true,
+      "catalogue": "software-engineer (reviewer hat)"
+    },
+    {
+      "id": "release_approver",
+      "name": "Release approver (named at setup; may be the PO)",
+      "accountable_for": [
+        "Go for production",
+        "rollback decision",
+        "the reason for a T11 release without a deploy on a project with a pipeline"
+      ],
+      "human_only": true,
+      "catalogue": "release-manager"
+    },
+    {
+      "id": "incident_owner",
+      "name": "Incident owner (default: the release approver)",
+      "accountable_for": [
+        "accept or decline a hotfix",
+        "fix forward, roll back, or stop"
+      ],
+      "human_only": true,
+      "catalogue": "sre (incident owner hat)"
+    },
+    {
+      "id": "designer",
+      "name": "Designer (only for UI work)",
+      "accountable_for": [
+        "Approved: line of the UX design"
+      ],
+      "human_only": true,
+      "catalogue": "ux-designer"
+    },
+    {
+      "id": "tech_lead",
+      "name": "Tech lead (only for an architecture signal)",
+      "accountable_for": [
+        "Accepted: line of the technical design"
+      ],
+      "human_only": true,
+      "catalogue": "tech-lead"
+    },
+    {
+      "id": "team",
+      "name": "Team (all people; one person facilitates, by rotation)",
+      "accountable_for": [
+        "retrospective actions",
+        "process values and Definition of Done"
+      ],
+      "human_only": true,
+      "catalogue": "all people of the team; the facilitator has the flow-lead hat"
+    },
+    {
+      "id": "agent",
+      "name": "AI agent (Claude Code session or subagent)",
+      "accountable_for": [
+        "drafts, builds, checks, and the moves that a check guards"
+      ],
+      "human_only": false,
+      "catalogue": "agent"
+    }
+  ],
+  "item_types": [
+    {
+      "id": "story",
+      "name": "User story",
+      "fields": [
+        "title",
+        "user story sentence",
+        "acceptance criteria",
+        "Behaviour spec (Gherkin)",
+        "label spec:draft|spec:ready",
+        "parent",
+        "rank",
+        "class of service",
+        "size call",
+        "due date (fixed date only)",
+        "iteration",
+        "assignee",
+        "agent marker"
+      ],
+      "start_state": "backlog"
+    },
+    {
+      "id": "bug",
+      "name": "Bug",
+      "fields": [
+        "title",
+        "broken rule (Now, must, Unchanged)",
+        "Behaviour spec (bug form)",
+        "severity",
+        "label spec:draft|spec:ready",
+        "rank",
+        "class of service",
+        "size call",
+        "due date (fixed date only)",
+        "iteration",
+        "assignee",
+        "agent marker"
+      ],
+      "start_state": "backlog"
+    },
+    {
+      "id": "chore",
+      "name": "Chore (upgrade, refactor, retro action, revert)",
+      "fields": [
+        "title",
+        "reason",
+        "## Checks table (at least 1 check)",
+        "rank",
+        "class of service",
+        "size call",
+        "due date (fixed date only)",
+        "iteration",
+        "assignee",
+        "agent marker"
+      ],
+      "start_state": "backlog"
+    },
+    {
+      "id": "spike",
+      "name": "Spike",
+      "fields": [
+        "the one question",
+        "time box",
+        "the decision that the answer feeds",
+        "rank",
+        "class of service",
+        "size call",
+        "due date (fixed date only)",
+        "iteration",
+        "assignee",
+        "agent marker"
+      ],
+      "start_state": "backlog"
+    },
+    {
+      "id": "feature",
+      "name": "Feature (parent of stories)",
+      "fields": [
+        "goal",
+        "scope in and out",
+        "acceptance criteria",
+        "child stories",
+        "rank"
+      ],
+      "start_state": "backlog"
+    },
+    {
+      "id": "epic",
+      "name": "Epic (parent of features)",
+      "fields": [
+        "outcome",
+        "scope",
+        "features",
+        "rank"
+      ],
+      "start_state": "backlog"
+    },
+    {
+      "id": "hotfix",
+      "name": "Hotfix (incident; class expedite; restores existing functionality and adds no new functionality; new work goes to the backlog as a normal item, D12)",
+      "fields": [
+        "broken rule (hotfix form)",
+        "severity",
+        "incident link",
+        "incident owner",
+        "rollback option",
+        "class of service = expedite",
+        "assignee",
+        "agent marker",
+        "user report (taken in by the service desk or another person)"
+      ],
+      "start_state": "backlog"
+    }
+  ],
+  "states": [
+    {
+      "id": "backlog",
+      "name": "Backlog",
+      "category": "backlog",
+      "wip_limit": null,
+      "owner_role": "po",
+      "terminal": false,
+      "common": "backlog-process",
+      "entry_policy": [
+        "A new request: a flow file with \"**Board:** backlog\", or a tracker item that a person made (spec:draft) [ALIGN: handover]",
+        "A parked item (B2, B6), or an item that a rule of the process sends back",
+        "It is an option: no commitment, and the PO can remove it at no cost [BP2]"
+      ],
+      "exit_policy": [
+        "B1 to Refining: P1 on record, Refining below its limit, Ready below its maximum",
+        "B3 to Removed: only the PO, with a reason",
+        "A hotfix leaves by the expedite transition of the process (handover.md section 5)"
+      ]
+    },
+    {
+      "id": "refining",
+      "name": "Refining",
+      "category": "backlog",
+      "wip_limit": 3,
+      "owner_role": "po",
+      "terminal": false,
+      "common": "backlog-process",
+      "entry_policy": [
+        "B1 from Backlog; B5 from Ready; the way back from development (handover.md section 4), also over the limit [ALIGN: handover]",
+        "The flow file has the route line and the Grill 1 answers or the skip line"
+      ],
+      "exit_policy": [
+        "handover-ready to Ready: the contract of handover.md section 2 (readycheck.py exit 0) and the \"ready <key>\" of the PO",
+        "B2 to Backlog (park, or 3 refine rounds with open questions); B4 to Removed (split or remove)",
+        "A feature or an epic leaves by the parent transition of the process"
+      ]
+    },
+    {
+      "id": "ready",
+      "name": "Ready for development",
+      "category": "ready",
+      "wip_limit": null,
+      "owner_role": "po",
+      "terminal": false,
+      "common": "backlog-process",
+      "entry_policy": [
+        "The first time only by the transition handover-ready [ALIGN: handover]",
+        "Back from the pull state of the process when nobody started the item (the reverse of the pull, for example the end of a Sprint): no new approval, and readycheck.py runs again at the next pull",
+        "The contract of handover.md section 2 is true; nobody started; the process has not pulled the item yet"
+      ],
+      "exit_policy": [
+        "The pull of the process (handover.md section 6); readycheck.py runs again at the pull",
+        "B5 to Refining (a rule changes, a gap, or a stale record); B6 to Backlog (park); B7 to Removed"
+      ]
+    },
+    {
+      "id": "in_progress",
+      "name": "In progress",
+      "category": "in_progress",
+      "wip_limit": 3,
+      "entry_policy": [
+        "A named Developer is the assignee; agent marker when an agent works",
+        "In progress count is below the limit (expedite excepted)",
+        "run.md header in docs/work/<item>/",
+        "Git (D7): an agent, and an item that runs at the same time as another item, works in its own worktree with its own port and test database; the creator removes it after the merge"
+      ],
+      "exit_policy": [
+        "In review: final gate passed and the PR is open (T6)",
+        "Blocked flag set or cleared without a move (T5)",
+        "Backlog: too big or spec wrong (T14), or the PO stops it (T15)",
+        "Hotfix: Removed by the incident owner, mitigated by rollback or not an incident (T16)",
+        "Parent: Done when each child is Done or Removed and the PO confirms (T23)"
+      ],
+      "owner_role": "dev",
+      "terminal": false
+    },
+    {
+      "id": "in_review",
+      "name": "In review",
+      "category": "review",
+      "wip_limit": 2,
+      "entry_policy": [
+        "A PR exists, linked with Refs (not a closing keyword)",
+        "workcheck.py --final and speclock.py check 0 errors (story, bug, hotfix); review.md 0 open blocking findings",
+        "In review count below the limit"
+      ],
+      "exit_policy": [
+        "Merged: a non-author approves, required checks green, a person merges (T8); solo: T9",
+        "In progress on requested changes or red CI (T7)",
+        "Backlog when the PR is closed without a merge (T17)",
+        "Git (D4, D5): squash merge by a person; with an open pull request main is merged into the branch, never rebased; the agent never force-pushes"
+      ],
+      "owner_role": "reviewer",
+      "terminal": false
+    },
+    {
+      "id": "merged",
+      "name": "Merged (ready to release)",
+      "category": "in_progress",
+      "wip_limit": null,
+      "entry_policy": [
+        "The PR is merged to main; the release note is under Unreleased"
+      ],
+      "exit_policy": [
+        "Done: Go by the release approver, deploy, green post-deploy check (T10); or no deploy, only under the rule of T11",
+        "Failed post-deploy check: rollback, a linked follow-up item, the next Go covers both (T12)",
+        "Removed: the PO decides not to release; a linked revert chore goes through T6-T10 (T13)"
+      ],
+      "owner_role": "release_approver",
+      "terminal": false
+    },
+    {
+      "id": "done",
+      "name": "Done (in production)",
+      "category": "done",
+      "wip_limit": null,
+      "entry_policy": [
+        "Each Definition of Done item is true",
+        "The release record names the item (VAL-FIX: F11); RESULTS is posted or 'skipped by <name>'"
+      ],
+      "exit_policy": [
+        "None. A later problem or a review finding is a new item with a source: link"
+      ],
+      "owner_role": "release_approver",
+      "terminal": true
+    },
+    {
+      "id": "removed",
+      "name": "Removed",
+      "category": "removed",
+      "wip_limit": null,
+      "entry_policy": [
+        "Declined, removed, split, or stopped by the PO (hotfix: the incident owner); the reason is in a comment"
+      ],
+      "exit_policy": [
+        "None. A new request starts at intake"
+      ],
+      "owner_role": "po",
+      "terminal": true
+    }
+  ],
+  "transitions": [
+    {
+      "id": "B1",
+      "from": "backlog",
+      "to": "refining",
+      "trigger": "Start of refinement: the PO confirmed the route with Grill 1 round 1 (P1), and the item is on top of the PO order or the PO named it",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "P1 on record: \"ok\", answers, \"skip\", or \"route <route>\" of the PO; the split approval of the PO (B4) is the P1 of each child",
+        "Refining below its limit",
+        "Ready below its maximum, when the process sets one (backlog-process.md section 9)"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Refining"
+        },
+        {
+          "artifact": "bl_flow",
+          "what": "route line, Grill 1 answers or \"grill-goal: skipped by <name> (<date>)\""
+        }
+      ],
+      "hard_check": {
+        "check": "movecheck.py --to refining: the decision reference of P1, the Refining count against its limit, the Ready count against its maximum",
+        "where": "script"
+      },
+      "common_stop": "P1",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "B2",
+      "from": "refining",
+      "to": "backlog",
+      "trigger": "The PO parks the item (\"park <key>\"), or the refine pass reaches 3 rounds with open questions",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "the decision of the PO, or the cap report of cycle.md"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Backlog"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "reason and the open questions"
+        }
+      ],
+      "hard_check": null,
+      "common_stop": "P1 or P3 option park",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "B3",
+      "from": "backlog",
+      "to": "removed",
+      "trigger": "The PO declines or removes the item (\"remove <key> <reason>\")",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "the decision of the PO with a reason"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Removed with the resolution"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "reason"
+        }
+      ],
+      "hard_check": {
+        "check": "movecheck.py --to removed: the decision reference of the PO with a reason; proof by the strongest source of the project (common.md A1-A3, A7)",
+        "where": "script"
+      },
+      "common_stop": "P1 option remove; P14",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "B4",
+      "from": "refining",
+      "to": "removed",
+      "trigger": "The item is too big and the PO approves the split (\"split <key>\"), or the PO removes it (\"remove <key> <reason>\")",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "split: each child exists, pushed after the yes of the PO to the exact list, with a \"split from\" link; each child starts in Backlog",
+        "remove: the decision of the PO with a reason"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Removed (resolution split, or the reason)"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "reason and the child keys"
+        }
+      ],
+      "hard_check": {
+        "check": "backlogtree.py: each child exists with its link before the parent closes; movecheck.py --to removed: the decision reference of the PO",
+        "where": "script"
+      },
+      "common_stop": "P3 option split or remove",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "handover-ready",
+      "name": "Ready for development",
+      "from": "refining",
+      "to": "ready",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike"
+      ],
+      "trigger": "The PO answers \"ready <key>\" to the question \"Is this item ready to build?\"",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "H1 type form: story and bug have acceptance criteria and a Behaviour spec with specsync.py check 0 errors (--kind bug for a bug); chore has a \"## Checks\" table with at least 1 check and the result in one sentence; spike has a question, a time box, and a decision line",
+        "H2 size and parts: backlogcheck.py 0 errors (at most 8 criteria and 7 rules; a larger item is split by B4, not handed over)",
+        "H3 no open question: each product question on the item has an answer of the PO, written into the criteria or the spec",
+        "H4 the item exists in the tracker or as docs/backlog/<key>.md, with its key, its type, the parent link of a child, a rank in the PO order, and a class of service (default standard; fixed date with a due date)",
+        "H5 the route is story, bug, chore, or spike (a feature or an epic hands over its children; a hotfix uses the expedite exception)",
+        "H6 the signals are on the item: \"UI work: yes or no\" and \"Architecture signal: yes or no\" (the designs are made after the hand-over)",
+        "H7 the PO (or the named deputy) answered \"ready <key>\" to \"Is this item ready to build?\", asked in a message of its own after the refine questions; the record is the strongest proof source of the project (common.md A1-A3, A7)",
+        "H8 the label spec:ready was set by the refine pass after H7, and the fingerprint of the Behaviour spec at the approval is in the hand-over comment"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_spec_label",
+          "what": "spec:ready (by the refine pass)"
+        },
+        {
+          "artifact": "bl_item",
+          "what": "the item, created by backlog-push when it is new"
+        },
+        {
+          "artifact": "bl_handover",
+          "what": "\"Approved: <name> (<role>, <date>, <proof reference>)\" and the comment \"Ready for development\" with the spec fingerprint, the signals, and the links"
+        },
+        {
+          "artifact": "bl_state",
+          "what": "state Ready"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "decision \"ready <key>\" with its proof reference"
+        }
+      ],
+      "hard_check": {
+        "check": "readycheck.py <key> exit 0 (H1-H6, H8), and movecheck.py --to ready finds the decision reference of the PO (H7). No capacity check: Ready has no limit on entry. The same check runs again at the pull of each process",
+        "where": "script"
+      },
+      "common_stop": "P3",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "B5",
+      "from": "ready",
+      "to": "refining",
+      "trigger": "Before the pull: the PO changes a rule, a gap is found, or the ready record is older than the stale limit of the process",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "the reason",
+        "for a changed rule: the decision of the PO (\"change <text>\" or \"return <key> <reason>\")"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Refining"
+        },
+        {
+          "artifact": "bl_spec_label",
+          "what": "spec:draft when a rule changes"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "reason"
+        }
+      ],
+      "hard_check": {
+        "check": "movecheck.py --to refining; specsync.py diff names the changed rules; a return may pass the Refining limit",
+        "where": "script"
+      },
+      "common_stop": "-",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "B6",
+      "from": "ready",
+      "to": "backlog",
+      "trigger": "The PO parks a ready item (\"park <key>\")",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "the decision of the PO"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Backlog"
+        },
+        {
+          "artifact": "bl_spec_label",
+          "what": "spec:draft"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "reason"
+        }
+      ],
+      "hard_check": {
+        "check": "work-process:move removes spec:ready, so readycheck.py fails until a new handover-ready",
+        "where": "script"
+      },
+      "common_stop": "P14",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "B7",
+      "from": "ready",
+      "to": "removed",
+      "trigger": "The PO removes a ready item (\"remove <key> <reason>\")",
+      "by_role": "po",
+      "agent_may_do": true,
+      "requires": [
+        "the decision of the PO with a reason"
+      ],
+      "writes": [
+        {
+          "artifact": "bl_state",
+          "what": "state Removed with the resolution"
+        },
+        {
+          "artifact": "bl_decision",
+          "what": "reason"
+        }
+      ],
+      "hard_check": {
+        "check": "movecheck.py --to removed: the decision reference of the PO with a reason; proof by the strongest source of the project (common.md A1-A3, A7)",
+        "where": "script"
+      },
+      "common_stop": "P14",
+      "common": "backlog-process",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "T4",
+      "from": "ready",
+      "to": "in_progress",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike"
+      ],
+      "trigger": "A Developer pulls the next item of the current iteration (expedite, fixed date, then rank); an agent may start it for that Developer",
+      "by_role": "dev",
+      "agent_may_do": true,
+      "agent_note": "for the named Developer, below the WIP limit",
+      "requires": [
+        "item in the current iteration (selected at planning, H4; added later only by the PO's yes at H3, as a found bug with 'PO informed', or as a hotfix) (TEST-FIX: C3, C10)",
+        "a named Developer as assignee",
+        "In progress below the limit",
+        "readycheck.py exit 0 again (the item can be days old) [ALIGN: handover]",
+        "item branch <type>/<key>-<slug> (feat, fix, chore, spike, hotfix), made by the agent at the first build step from an up-to-date origin/main (GF R1)",
+        "own worktree when an agent or another item runs at the same time: own port and own test database (D7)"
+      ],
+      "writes": [
+        {
+          "what": "assignee and agent marker",
+          "artifact": "assignee_marker"
+        },
+        {
+          "what": "status In progress",
+          "artifact": "status_field"
+        },
+        {
+          "what": "run.md header",
+          "artifact": "run_file"
+        },
+        {
+          "what": "item branch from an up-to-date origin/main (GF R1)",
+          "artifact": "git_branch"
+        },
+        {
+          "what": "git worktree add -b <branch> ../<repo>-<key> origin/main when an agent or another item runs at the same time (D7; GR S7)",
+          "artifact": "worktree"
+        }
+      ],
+      "hard_check": {
+        "check": "work-process:move counts In progress against the limit and checks the iteration field; the optional PreToolUse move guard (A11) blocks a tracker write without the move token. Neither stops gh, az, glab, curl, or the web UI",
+        "where": "script",
+        "strength": "HARD",
+        "blocks": true,
+        "proof": "script refusal inside the skill path only"
+      },
+      "stop": "-",
+      "cite": "S18 S4",
+      "fix": "M9",
+      "pull": true,
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "T5",
+      "from": "in_progress",
+      "to": "in_progress",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "The work waits on something outside the team (or the wait ends): set or clear the blocked flag; the item keeps its WIP place",
+      "by_role": "dev",
+      "agent_may_do": true,
+      "agent_note": "facts, not a decision: posted at once (VAL-FIX: M5)",
+      "requires": [
+        "what it waits for, the owner of the blocker, the since date"
+      ],
+      "writes": [
+        {
+          "what": "Blocked: <what>; owner; since <date> (or Unblocked <date>)",
+          "artifact": "comment_blocked"
+        },
+        {
+          "what": "flag set or cleared",
+          "artifact": "blocked_flag"
+        }
+      ],
+      "hard_check": null,
+      "stop": "-",
+      "cite": "S12",
+      "fix": "M9, F12"
+    },
+    {
+      "id": "T6",
+      "from": "in_progress",
+      "to": "in_review",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "Final gate: the scripts pass and the Developer says yes to open the PR (setting 'Final gate: ask'); with 'Final gate: pr' the agent opens the PR when the scripts pass",
+      "by_role": "dev",
+      "agent_may_do": true,
+      "agent_note": "opens the PR after the yes, or at once in mode pr",
+      "requires": [
+        "final gate scripts 0 errors",
+        "Developer's yes (mode ask, H10)",
+        "In review below its limit, else the item waits with the blocked flag 'review room'; not for a return after T7 of the same PR or for a hotfix (TEST-FIX: C4, C5)",
+        "branch update (D5): rebase only an own branch that is not pushed; after the push or with an open pull request, merge main into the branch; a person may push a rebased own branch with --force-with-lease --force-if-includes; the agent never force-pushes",
+        "the agent pushes only the item branch, only after the pr line; never main, a release branch, or a tag (GF R2)"
+      ],
+      "writes": [
+        {
+          "what": "PR opened, linked with Refs",
+          "artifact": "pull_request"
+        },
+        {
+          "what": "status In review",
+          "artifact": "status_field"
+        },
+        {
+          "what": "0 open blocking findings",
+          "artifact": "review_file"
+        },
+        {
+          "what": "entry under Unreleased in the PR branch",
+          "artifact": "release_note"
+        },
+        {
+          "what": "item branch pushed, pull request to main (route B hotfix: after the merge to main also the pick pull request hotfix/<key>-pick to release/<production tag>)",
+          "artifact": "git_branch"
+        }
+      ],
+      "hard_check": {
+        "check": "per type: story, bug, hotfix = workcheck.py --final and speclock.py check; chore = ## Checks results; spike = a fresh reviewer checked the answer; review.md 0 open blocking findings; In review count; spike: docs/work/<item>/spike.md with a Decision line (TEST-FIX: C7)",
+        "where": "script",
+        "strength": "HARD",
+        "blocks": true,
+        "proof": "script; the Developer's yes is SOFT"
+      },
+      "stop": "H10 (mode ask)",
+      "cite": "S62 S64 S22",
+      "fix": "M5"
+    },
+    {
+      "id": "T7",
+      "from": "in_review",
+      "to": "in_progress",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "Changes requested, CI red, or a blocking comment",
+      "by_role": "reviewer",
+      "agent_may_do": true,
+      "agent_note": "when the tool shows it",
+      "requires": [
+        "changes requested, red CI, or a blocking comment",
+        "fix commits on the same branch, pushed without force; when main moved, merge main into the branch, no rebase (D5)"
+      ],
+      "writes": [
+        {
+          "what": "status In progress",
+          "artifact": "status_field"
+        },
+        {
+          "what": "review round n",
+          "artifact": "review_file"
+        }
+      ],
+      "hard_check": {
+        "check": "round counter of cycle.md: at the cap the agent stops and the Developer decides; a return is never refused by a WIP limit",
+        "where": "script",
+        "strength": "HARD",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "H11",
+      "cite": "S64",
+      "fix": ""
+    },
+    {
+      "id": "T8",
+      "from": "in_review",
+      "to": "merged",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "A reviewer who is not the author approves; required checks are green; a person merges",
+      "by_role": "reviewer",
+      "agent_may_do": false,
+      "requires": [
+        "PR approval by a non-author (H11)",
+        "required checks green",
+        "a person merges; the agent has no merge right",
+        "merge method (D4): squash merge for one item; a merge commit (--no-ff) only for a long or shared branch or a back-merge; a person merges, never the agent; then the branch is deleted",
+        "signed commits are not required; when the owner requires them, rebase-and-merge is not used (D8; GR S9, S11)"
+      ],
+      "writes": [
+        {
+          "what": "merge commit",
+          "artifact": "pull_request"
+        },
+        {
+          "what": "status Merged",
+          "artifact": "status_field"
+        },
+        {
+          "what": "Verify line: PR link, merged",
+          "artifact": "flow_file"
+        },
+        {
+          "what": "squash merge into main, also for a hotfix on route B; branch deleted (D4)",
+          "artifact": "git_branch"
+        },
+        {
+          "what": "removed by its creator after the merge: git worktree remove, git worktree prune (D7; GR S7)",
+          "artifact": "worktree"
+        }
+      ],
+      "hard_check": {
+        "check": "server rule: Require a pull request before merging with required approvals and required checks (GitHub ruleset or branch protection); GitLab: prevent creator approval (default on) and committers approval; Azure DevOps: minimum reviewers; deny rule on gh pr merge for the agent; the allowed merge methods of the ruleset follow D4 (squash; merge commit only where the project has long or shared branches) (GF 4.2)",
+        "where": "person",
+        "strength": "HARD on GitLab; HARD on GitHub and Azure DevOps after the setup test (Q5), SOFT until then",
+        "blocks": true,
+        "proof": "server rule on the git host [S29][S30][S33][S35]"
+      },
+      "stop": "H11",
+      "cite": "S20 S29 S30 S33 S35",
+      "fix": "F25"
+    },
+    {
+      "id": "T9",
+      "from": "in_review",
+      "to": "merged",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "Solo mode (one Developer): required checks and the fresh-agent review job are green; the person merges the own PR",
+      "by_role": "dev",
+      "agent_may_do": false,
+      "requires": [
+        "Solo: yes in ## Process",
+        "required checks green, including the agent-review job with 0 blocking findings",
+        "the person merges",
+        "merge method (D4): squash merge for one item; a merge commit (--no-ff) only for a long or shared branch or a back-merge; a person merges, never the agent; then the branch is deleted",
+        "signed commits are not required; when the owner requires them, rebase-and-merge is not used (D8; GR S9, S11)"
+      ],
+      "writes": [
+        {
+          "what": "merge commit",
+          "artifact": "pull_request"
+        },
+        {
+          "what": "status Merged",
+          "artifact": "status_field"
+        },
+        {
+          "what": "Verify line: solo, agent-review job link",
+          "artifact": "flow_file"
+        },
+        {
+          "what": "squash merge into main, also for a hotfix on route B; branch deleted (D4)",
+          "artifact": "git_branch"
+        },
+        {
+          "what": "removed by its creator after the merge: git worktree remove, git worktree prune (D7; GR S7)",
+          "artifact": "worktree"
+        }
+      ],
+      "hard_check": {
+        "check": "required status checks before merge: tests and the agent-review job (a fresh agent that did not write the code); the allowed merge methods of the ruleset follow D4 (squash; merge commit only where the project has long or shared branches) (GF 4.2)",
+        "where": "ci",
+        "strength": "HARD for the checks; no human second look: the Go (H12) is the human check",
+        "blocks": true,
+        "proof": "required status check [S29]"
+      },
+      "stop": "H12 later",
+      "cite": "S29 S24",
+      "fix": ""
+    },
+    {
+      "id": "T10",
+      "from": "merged",
+      "to": "done",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "hotfix"
+      ],
+      "trigger": "The release approver gives Go; the pipeline deploys; the post-deploy check is green",
+      "by_role": "release_approver",
+      "agent_may_do": false,
+      "requires": [
+        "Go by the release approver (H12)",
+        "post-deploy check green",
+        "the pipeline tags the deployed commit; hotfix route B: the Go is for the new tag on release/<production tag>, after the fix merged to main and was cherry-picked with -x onto that branch; the items that wait on main keep their place (D6; GF R4)"
+      ],
+      "writes": [
+        {
+          "what": "Go: <name> (<date>), scope, post-deploy result",
+          "artifact": "release_record"
+        },
+        {
+          "what": "status Done",
+          "artifact": "status_field"
+        },
+        {
+          "what": "RESULTS, or 'skipped by <name>'",
+          "artifact": "comment_results"
+        },
+        {
+          "what": "Release line",
+          "artifact": "flow_file"
+        }
+      ],
+      "hard_check": {
+        "check": "environment protection: required reviewer = release approver (GitHub, Prevent self-review off in solo mode); GitLab deployment approvals; Azure DevOps approvals and checks; post-deploy check job",
+        "where": "ci",
+        "strength": "HARD with a pipeline; SOFT in mode prepare without one",
+        "blocks": true,
+        "proof": "environment approval [S32][S34][S36]"
+      },
+      "stop": "H12, H18",
+      "cite": "S14 S19 S32 S34 S36",
+      "fix": "F11"
+    },
+    {
+      "id": "T11",
+      "from": "merged",
+      "to": "done",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike"
+      ],
+      "trigger": "No deploy: (a) the project has 'Release: none', (b) pathcheck.py shows that the diff touches only the docs paths of ## Process, or (c) a spike with its decision line; with a pipeline, cases (b) and (c) need the release approver's yes on the reason",
+      "by_role": "release_approver",
+      "agent_may_do": true,
+      "agent_note": "only case (a) without a person; (b) and (c) after the release approver's yes",
+      "requires": [
+        "the merge approval of H11 already given",
+        "case (a), (b) with pathcheck.py exit 0, or (c) with the decision line",
+        "the release approver's approval for (b) and (c) on a project with a pipeline"
+      ],
+      "writes": [
+        {
+          "what": "status Done",
+          "artifact": "status_field"
+        },
+        {
+          "what": "Release: - with the case and reason",
+          "artifact": "flow_file"
+        },
+        {
+          "what": "RESULTS",
+          "artifact": "comment_results"
+        }
+      ],
+      "hard_check": {
+        "check": "pathcheck.py (new): the merged diff touches only the listed docs paths; flowstate.py check --final: the Release line names the case",
+        "where": "script",
+        "strength": "HARD for (a) and (b); the yes for (b) and (c) is SOFT",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "H12 (cases b and c with a pipeline)",
+      "cite": "S62",
+      "fix": "M3"
+    },
+    {
+      "id": "T12",
+      "from": "merged",
+      "to": "merged",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "hotfix"
+      ],
+      "trigger": "The post-deploy check failed: a person or the pipeline rolls back; a new linked item fixes the cause; the next Go covers both",
+      "by_role": "release_approver",
+      "agent_may_do": false,
+      "requires": [
+        "rollback by a person or the pipeline",
+        "a new bug or hotfix item with a source: link",
+        "follow-up item with class fixed date, added to the current iteration by the PO's yes at H3; prepare-release refuses a Go while the follow-up is not merged; after 2 working days work-process:board asks the PO: wait or revert chore T13 (TEST-FIX: C6; DEFAULT)"
+      ],
+      "writes": [
+        {
+          "what": "rolled back <time>, reason",
+          "artifact": "release_record"
+        },
+        {
+          "what": "ROLLBACK with the follow-up key",
+          "artifact": "comment_rollback"
+        },
+        {
+          "what": "new item with source: link",
+          "artifact": "backlog_item"
+        }
+      ],
+      "hard_check": {
+        "check": "the agent has no production credentials and the deploy commands are denied",
+        "where": "person",
+        "strength": "SOFT for the deny rules (best effort); HARD where production credentials live only in the CI environment",
+        "blocks": false,
+        "proof": "deny rules [S26]; environment secrets [S32]"
+      },
+      "stop": "H12",
+      "cite": "S62 S26",
+      "fix": "",
+      "align": "ALIGN: D4a (the rule was here already)"
+    },
+    {
+      "id": "T13",
+      "from": "merged",
+      "to": "removed",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "The PO decides not to release: a linked revert chore is created and goes through T6-T10 itself (review, Go)",
+      "by_role": "po",
+      "agent_may_do": false,
+      "requires": [
+        "PO decision",
+        "a revert chore with a source: link to this item",
+        "a revert is a new pull request with its own review (D4): one commit after a squash merge, git revert -m 1 for a merge commit; the reverted branch does not merge again: the work comes back as a new item on a new branch (GR S5, S8; GF R6)"
+      ],
+      "writes": [
+        {
+          "what": "Decision: remove, revert chore key",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "revert chore",
+          "artifact": "backlog_item"
+        },
+        {
+          "what": "status Removed",
+          "artifact": "status_field"
+        },
+        {
+          "what": "revert branch and its own pull request (D4)",
+          "artifact": "git_branch"
+        }
+      ],
+      "hard_check": {
+        "check": "work-process:move refuses T13 without a linked revert chore; the revert itself needs H11 and H12",
+        "where": "script",
+        "strength": "HARD for the link; the revert is HARD through H11 and H12",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "H16",
+      "cite": "S20 S29",
+      "fix": "M4",
+      "align": "ALIGN: D4b (the rule was here already)"
+    },
+    {
+      "id": "T14",
+      "from": "in_progress",
+      "to": "refining",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike"
+      ],
+      "trigger": "The Developer finds the item too big or the spec wrong and returns it to the PO",
+      "by_role": "dev",
+      "agent_may_do": true,
+      "agent_note": "after the Developer's decision",
+      "requires": [
+        "reason and open questions",
+        "branch and work folder stay; a split child names them in its How line (TEST-FIX: C3)",
+        "\"return <key> <reason>\" of the developer (autonomous: the written reason of the run) [ALIGN: handover]",
+        "the product part is a question to the PO by po-questions.md [ALIGN: handover]",
+        "the branch and the work folder stay; the work-in-progress place is free; the age is not reset [ALIGN: handover]",
+        "a return enters Refining also over its limit; no new B1 until Refining is under its limit again [ALIGN: handover]"
+      ],
+      "writes": [
+        {
+          "what": "reason and open questions",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "status Backlog",
+          "artifact": "status_field"
+        },
+        {
+          "what": "spec:ready removed",
+          "artifact": "ready_label"
+        },
+        {
+          "what": "iteration cleared",
+          "artifact": "iteration_field"
+        },
+        {
+          "what": "Returned: <key>",
+          "artifact": "iteration_record"
+        }
+      ],
+      "hard_check": {
+        "check": "work-process:move removes spec:ready; a new Ready needs a new PO approval (B1 + handover-ready (was T1))",
+        "where": "script",
+        "strength": "HARD",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "H7 or H10 option 'return'",
+      "cite": "S7 S64",
+      "fix": "",
+      "handback": true,
+      "handback_rule": "../common/handover.md section 4",
+      "align": "ALIGN: handover",
+      "handback_check": "work-process:move: the decision reference of the return; specsync.py diff names the changed rules and move removes spec:ready when a rule changes; the way into Ready is handover-ready again"
+    },
+    {
+      "id": "T15",
+      "from": "in_progress",
+      "to": "backlog",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "feature",
+        "epic"
+      ],
+      "trigger": "The PO stops a started item; the work folder and the branch stay",
+      "by_role": "po",
+      "agent_may_do": true,
+      "agent_note": "after the PO's words",
+      "requires": [
+        "PO decision with a reason",
+        "branch and work folder stay (TEST-FIX: C3)"
+      ],
+      "writes": [
+        {
+          "what": "Decision: stop",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "status Backlog",
+          "artifact": "status_field"
+        },
+        {
+          "what": "iteration cleared",
+          "artifact": "iteration_field"
+        }
+      ],
+      "hard_check": {
+        "check": "the person's typed decision, recorded by the UserPromptSubmit hook decisionlog.py; work-process:board lists the move and its actor the next day",
+        "where": "person",
+        "strength": "SOFT",
+        "blocks": false,
+        "proof": "UserPromptSubmit record [S25]"
+      },
+      "stop": "H16",
+      "cite": "S5",
+      "fix": "M2"
+    },
+    {
+      "id": "T16",
+      "from": "in_progress",
+      "to": "removed",
+      "item_types": [
+        "hotfix"
+      ],
+      "trigger": "The incident owner ends the hotfix without a code change: mitigated by a rollback, or not an incident after all; a follow-up item gets a source: link",
+      "by_role": "incident_owner",
+      "agent_may_do": false,
+      "requires": [
+        "incident owner decision with a reason"
+      ],
+      "writes": [
+        {
+          "what": "Decision: mitigated or not an incident; follow-up key",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "status Removed",
+          "artifact": "status_field"
+        }
+      ],
+      "hard_check": {
+        "check": "incident owner's typed decision, UserPromptSubmit record",
+        "where": "person",
+        "strength": "SOFT",
+        "blocks": false,
+        "proof": "UserPromptSubmit record [S25]"
+      },
+      "stop": "H13",
+      "cite": "S62",
+      "fix": "M4"
+    },
+    {
+      "id": "T17",
+      "from": "in_review",
+      "to": "backlog",
+      "item_types": [
+        "story",
+        "bug",
+        "chore",
+        "spike",
+        "hotfix"
+      ],
+      "trigger": "The PR is closed without a merge (the PO stops it, or the approach is rejected)",
+      "by_role": "po",
+      "agent_may_do": true,
+      "agent_note": "when the tool shows the PR closed",
+      "requires": [
+        "PR closed, not merged",
+        "PO decision",
+        "branch and work folder stay (TEST-FIX: C3)"
+      ],
+      "writes": [
+        {
+          "what": "Decision: stop, PR link",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "status Backlog",
+          "artifact": "status_field"
+        }
+      ],
+      "hard_check": {
+        "check": "the PR state closed-not-merged is read from the git host",
+        "where": "script",
+        "strength": "HARD for the PR state; the PO's decision is SOFT",
+        "blocks": true,
+        "proof": "git host state"
+      },
+      "stop": "H16",
+      "cite": "S5",
+      "fix": ""
+    },
+    {
+      "id": "T20",
+      "from": "backlog",
+      "to": "in_progress",
+      "item_types": [
+        "hotfix"
+      ],
+      "trigger": "Production is harmed now: the incident owner accepts the hotfix; it skips Ready and the iteration plan",
+      "by_role": "incident_owner",
+      "agent_may_do": false,
+      "requires": [
+        "incident owner decision (H13)",
+        "at most 1 hotfix in In progress",
+        "hotfix start point (D6): route A when Merged is empty (main is the production tag): hotfix/<key>-<slug> from main, squash merge, Go, roll forward; route B when Merged holds merged items without a Go: the fix goes to main first (hotfix/<key>-<slug> from main, normal pull request, squash merge), then the incident owner makes release/<production tag> from the production tag, a second pull request hotfix/<key>-pick brings the fix onto it with git cherry-pick -x, and the Go deploys a new tag on it; never fix only on the release branch; the pick pull request has the main ruleset on release/*, so its review is HARD (D11b)"
+      ],
+      "writes": [
+        {
+          "what": "assignee named by the incident owner; agent marker",
+          "artifact": "assignee_marker"
+        },
+        {
+          "what": "status In progress",
+          "artifact": "status_field"
+        },
+        {
+          "what": "run.md header",
+          "artifact": "run_file"
+        },
+        {
+          "what": "incident owner, rollback option",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "class expedite",
+          "artifact": "class_field"
+        },
+        {
+          "what": "Expedite added, PO informed",
+          "artifact": "iteration_record"
+        },
+        {
+          "what": "route hotfix",
+          "artifact": "flow_file"
+        },
+        {
+          "what": "hotfix/<key>-<slug> from main on both routes; route B adds release/<production tag> from the production tag and hotfix/<key>-pick with git cherry-pick -x (D6)",
+          "artifact": "git_branch"
+        },
+        {
+          "what": "own worktree, so the item in progress is not touched (D7; GR S7)",
+          "artifact": "worktree"
+        }
+      ],
+      "hard_check": {
+        "check": "work-process:move: at most 1 hotfix In progress; it may pass the In progress and the In review limit (TEST-FIX: C5)",
+        "where": "script",
+        "strength": "HARD for the count; the acceptance is SOFT",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "H13",
+      "cite": "S62 S67",
+      "fix": "",
+      "handover": "expedite",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "T21",
+      "from": "backlog",
+      "to": "removed",
+      "item_types": [
+        "hotfix"
+      ],
+      "trigger": "The incident owner decides it is not an incident (it may come back as a bug)",
+      "by_role": "incident_owner",
+      "agent_may_do": false,
+      "requires": [
+        "incident owner decision"
+      ],
+      "writes": [
+        {
+          "what": "reason; link to the new bug request",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "status Removed",
+          "artifact": "status_field"
+        }
+      ],
+      "hard_check": {
+        "check": "incident owner's typed decision, UserPromptSubmit record",
+        "where": "person",
+        "strength": "SOFT",
+        "blocks": false,
+        "proof": "UserPromptSubmit record [S25]"
+      },
+      "stop": "H13",
+      "cite": "S62",
+      "fix": "M2"
+    },
+    {
+      "id": "T22",
+      "from": "refining",
+      "to": "in_progress",
+      "item_types": [
+        "feature",
+        "epic"
+      ],
+      "trigger": "The first child item enters In progress (ALIGN: handover: a parent waits in Refining, not in Ready)",
+      "by_role": "agent",
+      "agent_may_do": true,
+      "agent_note": "roll-up",
+      "requires": [
+        "a child item is In progress"
+      ],
+      "writes": [
+        {
+          "what": "status In progress",
+          "artifact": "status_field"
+        }
+      ],
+      "hard_check": {
+        "check": "work-process:move reads the child states; a parent does not count in WIP",
+        "where": "script",
+        "strength": "HARD",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "-",
+      "cite": "S64",
+      "fix": "",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "T23",
+      "from": "in_progress",
+      "to": "done",
+      "item_types": [
+        "feature",
+        "epic"
+      ],
+      "trigger": "Each child is Done or Removed, and the PO confirms the outcome at the iteration review",
+      "by_role": "po",
+      "agent_may_do": false,
+      "requires": [
+        "each child Done or Removed",
+        "PO approval of the outcome at the iteration review (H14)"
+      ],
+      "writes": [
+        {
+          "what": "status Done",
+          "artifact": "status_field"
+        },
+        {
+          "what": "outcome line",
+          "artifact": "iteration_record"
+        },
+        {
+          "what": "RESULTS: children and releases",
+          "artifact": "comment_results"
+        }
+      ],
+      "hard_check": {
+        "check": "children check: no open child",
+        "where": "script",
+        "strength": "HARD for the children; the PO's approval is SOFT (HARD when the iteration record merges by PR)",
+        "blocks": true,
+        "proof": "script"
+      },
+      "stop": "H14",
+      "cite": "S2 S64",
+      "fix": ""
+    }
+  ],
+  "events": [
+    {
+      "id": "E1",
+      "name": "Iteration planning",
+      "cadence": "first working day of each iteration (1 week for 1-3 people, 2 weeks for 4-9)",
+      "timebox": "DESIGN: 30 minutes per iteration week (no source timebox)",
+      "participants": [
+        "po",
+        "dev",
+        "agent"
+      ],
+      "inputs": [
+        "backlog_item",
+        "rank_field",
+        "iteration_record"
+      ],
+      "outputs": [
+        {
+          "what": "selected items in rank order with a one-line How, the team's own forecast ('no data' in iteration 1), review capacity",
+          "artifact": "iteration_record"
+        },
+        {
+          "what": "iteration membership",
+          "artifact": "iteration_field"
+        }
+      ],
+      "skill": "work-process:cycle",
+      "decides": "PO: rank; Developers: how much",
+      "cite": "S10 S4"
+    },
+    {
+      "id": "E2",
+      "name": "Daily check (asynchronous)",
+      "cadence": "each working day",
+      "timebox": "none: a list; DESIGN: a 15-minute talk only when the list asks for it",
+      "participants": [
+        "dev",
+        "agent",
+        "po"
+      ],
+      "inputs": [
+        "board",
+        "run_file"
+      ],
+      "outputs": [
+        {
+          "what": "deviation list: blocked flags, items older than one week, red CI, failed agent runs, review queue, items that wait for a person; audit of moves and actors (session message)",
+          "artifact": "board"
+        },
+        {
+          "what": "BLOCKED facts posted at once",
+          "artifact": "comment_blocked"
+        }
+      ],
+      "skill": "work-process:board",
+      "decides": "Developers: the plan for the day; PO: answers",
+      "cite": "S2 S12"
+    },
+    {
+      "id": "E3",
+      "name": "Refinement (continuous)",
+      "cadence": "continuous; top of the rank",
+      "timebox": "none; at most 3 question rounds (cycle.md)",
+      "participants": [
+        "po",
+        "dev",
+        "agent"
+      ],
+      "inputs": [
+        "backlog_item",
+        "flow_file"
+      ],
+      "outputs": [
+        {
+          "what": "spec:ready and Approved: link after the PO's own yes",
+          "artifact": "ready_label"
+        },
+        {
+          "what": "questions and answers",
+          "artifact": "comment_decision"
+        },
+        {
+          "what": "size call",
+          "artifact": "size_field"
+        },
+        {
+          "what": "rank set or changed by the PO (VAL-FIX: M7)",
+          "artifact": "rank_field"
+        }
+      ],
+      "skill": "product-flow:refine",
+      "decides": "PO: text and Ready; Developers: size call",
+      "cite": "S5 S7"
+    },
+    {
+      "id": "E4",
+      "name": "Iteration review and retrospective (one session, two parts)",
+      "cadence": "last working day of the iteration",
+      "timebox": "DESIGN: 45 minutes per iteration week in total",
+      "participants": [
+        "po",
+        "team",
+        "agent"
+      ],
+      "inputs": [
+        "iteration_record",
+        "release_record",
+        "review_file"
+      ],
+      "outputs": [
+        {
+          "what": "Review: done and released items, carried-over items, 6 core metrics, PO outcome line",
+          "artifact": "iteration_record"
+        },
+        {
+          "what": "feedback as new items with a source: link",
+          "artifact": "backlog_item"
+        },
+        {
+          "what": "1 to 3 actions as chore items",
+          "artifact": "retro_item"
+        },
+        {
+          "what": "process change by PR (CODEOWNERS)",
+          "artifact": "process_config"
+        }
+      ],
+      "skill": "work-process:cycle",
+      "decides": "PO: outcome and new items; Team: actions",
+      "cite": "S2 S61 S65"
+    },
+    {
+      "id": "E5",
+      "name": "Intake",
+      "cadence": "when a request arrives",
+      "timebox": "none",
+      "participants": [
+        "po",
+        "agent"
+      ],
+      "inputs": [
+        "backlog_item",
+        "flow_file"
+      ],
+      "outputs": [
+        {
+          "what": "request, route, Grill 1 decisions",
+          "artifact": "flow_file"
+        },
+        {
+          "what": "answers to an open stop only (SOFT audit)",
+          "artifact": "decision_log"
+        }
+      ],
+      "skill": "delivery-flow:flow",
+      "decides": "PO: grill answers; the push is approved at H3",
+      "cite": "S62 S63"
+    },
+    {
+      "id": "E6",
+      "name": "Release",
+      "cadence": "on demand; at least once per iteration",
+      "timebox": "none",
+      "participants": [
+        "release_approver",
+        "dev",
+        "agent"
+      ],
+      "inputs": [
+        "pull_request",
+        "release_note",
+        "status_field"
+      ],
+      "outputs": [
+        {
+          "what": "release record with Go: and the post-deploy result",
+          "artifact": "release_record"
+        },
+        {
+          "what": "RESULTS after one yes per release",
+          "artifact": "comment_results"
+        }
+      ],
+      "skill": "delivery-flow:prepare-release",
+      "decides": "Release approver: Go",
+      "cite": "S2 S14 S16"
+    },
+    {
+      "id": "E7",
+      "name": "Learn (after release; never holds Done)",
+      "cadence": "after a release with a measure, and after each hotfix",
+      "timebox": "none",
+      "participants": [
+        "po",
+        "incident_owner",
+        "agent"
+      ],
+      "inputs": [
+        "release_record",
+        "flow_file"
+      ],
+      "outputs": [
+        {
+          "what": "## Learn line: measure read, postmortem link",
+          "artifact": "flow_file"
+        },
+        {
+          "what": "chosen findings as items with a source: link",
+          "artifact": "backlog_item"
+        }
+      ],
+      "skill": "delivery-flow:operate",
+      "decides": "PO (incident owner for a postmortem): which finding becomes an item",
+      "cite": "S62"
+    },
+    {
+      "id": "E8",
+      "name": "Design approval (inside In progress, before the plan gate)",
+      "cadence": "per item with UI work or an architecture signal",
+      "timebox": "none; at most 2 change rounds",
+      "participants": [
+        "designer",
+        "tech_lead",
+        "agent"
+      ],
+      "inputs": [
+        "backlog_item",
+        "flow_file",
+        "run_file"
+      ],
+      "outputs": [
+        {
+          "what": "Approved: in ux-design.md; Accepted: in arch.md",
+          "artifact": "design_record"
+        }
+      ],
+      "skill": "ux-design:ux-design",
+      "decides": "Designer; tech lead",
+      "cite": "S62"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "flow_file",
+      "name": "Flow file (request, route, grill decisions, stage lines, Item status lines, ## Learn)",
+      "location": "repo path",
+      "owner_role": "dev",
+      "source": "S62",
+      "path": "docs/flow/<slug>.md"
+    },
+    {
+      "id": "run_file",
+      "name": "Work folder (run.md, spec.md, plan.md)",
+      "location": "repo path",
+      "owner_role": "dev",
+      "source": "S62",
+      "path": "docs/work/<item>/"
+    },
+    {
+      "id": "review_file",
+      "name": "Review result",
+      "location": "repo path",
+      "owner_role": "reviewer",
+      "source": "S64",
+      "path": "docs/work/<item>/review.md"
+    },
+    {
+      "id": "design_record",
+      "name": "UX and technical design (Approved:, Accepted:)",
+      "location": "repo path",
+      "owner_role": "designer",
+      "source": "S62",
+      "path": "docs/work/<item>/ux-design.md, arch.md"
+    },
+    {
+      "id": "status_field",
+      "name": "Status (vendor state of tracker_map; files: **Board:** line)",
+      "location": "tracker field",
+      "owner_role": "dev",
+      "source": "S43",
+      "path": "Status / State / Project Status; files: **Board:**"
+    },
+    {
+      "id": "ready_label",
+      "name": "Label spec:ready with the Approved: link (files: **Status:** spec:ready)",
+      "location": "tracker field",
+      "owner_role": "po",
+      "source": "S7",
+      "path": "label spec:ready; files: **Status:**"
+    },
+    {
+      "id": "iteration_field",
+      "name": "Iteration membership (Sprint, Iteration Path, Iteration, Cycle; files: **Iteration:**)",
+      "location": "tracker field",
+      "owner_role": "dev",
+      "source": "S4",
+      "path": "iteration field; files: **Iteration:**"
+    },
+    {
+      "id": "rank_field",
+      "name": "Backlog rank set by the PO (VAL-FIX: M7)",
+      "location": "tracker field",
+      "owner_role": "po",
+      "source": "S5",
+      "path": "tracker rank; files: docs/backlog/order.md"
+    },
+    {
+      "id": "class_field",
+      "name": "Class of service and due date (VAL-FIX: M7)",
+      "location": "tracker field",
+      "owner_role": "po",
+      "source": "S67",
+      "path": "priority or label class:<name>, due date; files: **Class:**, **Due:**"
+    },
+    {
+      "id": "size_field",
+      "name": "Size call of a Developer (fits one week: yes or no) (VAL-FIX: M7)",
+      "location": "tracker field",
+      "owner_role": "dev",
+      "source": "S19",
+      "path": "label or field size; files: **Size:**"
+    },
+    {
+      "id": "blocked_flag",
+      "name": "Blocked flag (label blocked or Jira flag) with since date (VAL-FIX: M9)",
+      "location": "tracker field",
+      "owner_role": "dev",
+      "source": "S12",
+      "path": "label blocked; files: **Blocked:**"
+    },
+    {
+      "id": "assignee_marker",
+      "name": "Assignee (a person) and agent marker (Linear delegate or label agent:claude)",
+      "location": "tracker field",
+      "owner_role": "dev",
+      "source": "S55",
+      "path": "assignee; files: **Agent:**"
+    },
+    {
+      "id": "backlog_item",
+      "name": "Backlog item (type, rank, class, parent, source: link)",
+      "location": "tracker field",
+      "owner_role": "po",
+      "source": "S5",
+      "path": "tracker item; files: docs/backlog/<key>.md"
+    },
+    {
+      "id": "comment_decision",
+      "name": "Comment DECISION",
+      "location": "tracker comment",
+      "owner_role": "po",
+      "source": "S62",
+      "path": "comment; files: ## Log"
+    },
+    {
+      "id": "comment_blocked",
+      "name": "Comment BLOCKED",
+      "location": "tracker comment",
+      "owner_role": "dev",
+      "source": "S12",
+      "path": "comment; files: ## Log"
+    },
+    {
+      "id": "comment_results",
+      "name": "Comment RESULTS",
+      "location": "tracker comment",
+      "owner_role": "dev",
+      "source": "S62",
+      "path": "comment; files: ## Log"
+    },
+    {
+      "id": "comment_rollback",
+      "name": "Comment ROLLBACK",
+      "location": "tracker comment",
+      "owner_role": "release_approver",
+      "source": "S62",
+      "path": "comment; files: ## Log"
+    },
+    {
+      "id": "iteration_record",
+      "name": "Iteration record (Plan, Added, Returned, Review, Retro)",
+      "location": "repo path",
+      "owner_role": "dev",
+      "source": "S4",
+      "path": "docs/iterations/<id>.md"
+    },
+    {
+      "id": "release_record",
+      "name": "Release record (scope, Go:, post-deploy result, rollback)",
+      "location": "repo path",
+      "owner_role": "release_approver",
+      "source": "S62",
+      "path": "docs/releases/<version-or-date>.md"
+    },
+    {
+      "id": "release_note",
+      "name": "Release note under Unreleased",
+      "location": "repo path",
+      "owner_role": "dev",
+      "source": "S62",
+      "path": "CHANGELOG.md"
+    },
+    {
+      "id": "pull_request",
+      "name": "Pull request on the git host, linked to the item",
+      "location": "repo path",
+      "owner_role": "reviewer",
+      "source": "S29",
+      "path": "git host PR"
+    },
+    {
+      "id": "process_config",
+      "name": "Process values and Definition of Done",
+      "location": "repo path",
+      "owner_role": "team",
+      "source": "S3",
+      "path": ".claude/process.json; ## Process in .claude/rules/delivery.md"
+    },
+    {
+      "id": "retro_item",
+      "name": "Retro action as a chore item, label retro",
+      "location": "tracker field",
+      "owner_role": "team",
+      "source": "S2",
+      "path": "tracker item"
+    },
+    {
+      "id": "decision_log",
+      "name": "Decision log .work-process/decisions.jsonl: typed answers to an open stop, written by decisionlog.py (SOFT audit; ALIGN: A1, G5)",
+      "location": "repo path",
+      "owner_role": "dev",
+      "source": "S25",
+      "path": ".work-process/decisions.jsonl (git-ignored)"
+    },
+    {
+      "id": "board",
+      "name": "Board view (one column per state, WIP limit, blocked flag)",
+      "location": "board",
+      "owner_role": "team",
+      "source": "S66",
+      "path": "tracker board; files: docs/board.md (generated)"
+    },
+    {
+      "id": "bl_flow",
+      "name": "Flow file (request, route line, Grill 1 answers or skip line, Know facts, Board line until the item exists)",
+      "location": "file in the repo: docs/flow/<slug>.md",
+      "owner_role": "agent",
+      "source": "BP4"
+    },
+    {
+      "id": "bl_item",
+      "name": "Backlog item (type, criteria, Behaviour spec or Checks table or spike question, parent link, signals)",
+      "location": "tracker item, or docs/backlog/<key>.md in Files mode",
+      "owner_role": "po",
+      "source": "BP3"
+    },
+    {
+      "id": "bl_state",
+      "name": "Board state of the shared front (backlog, refining, ready, removed)",
+      "location": "tracker status field or board column; the **Board:** line in Files mode",
+      "owner_role": "po",
+      "source": "BP4"
+    },
+    {
+      "id": "bl_spec_label",
+      "name": "Status label spec:draft or spec:ready (set only by the refine pass)",
+      "location": "tracker label or tag; the **Status:** line in Files mode",
+      "owner_role": "po",
+      "source": "BP3"
+    },
+    {
+      "id": "bl_decision",
+      "name": "Decision comment (decision word, person, date, reason, proof reference)",
+      "location": "tracker comment, template \"decision\"; \"## History\" in Files mode",
+      "owner_role": "po",
+      "source": "BP4"
+    },
+    {
+      "id": "bl_handover",
+      "name": "Hand-over record: the \"Approved:\" line in the item and the comment \"Ready for development\" (template \"ready\")",
+      "location": "tracker field or item text, and one tracker comment; \"## History\" in Files mode",
+      "owner_role": "po",
+      "source": "BP4"
+    },
+    {
+      "id": "git_branch",
+      "name": "Git branches of the item: the item branch <type>/<key>-<slug>; for a hotfix on route B also release/<production tag> and hotfix/<key>-pick (D6; GF R1, R5)",
+      "location": "git host",
+      "owner_role": "agent",
+      "source": "GIT"
+    },
+    {
+      "id": "worktree",
+      "name": "Worktree of an agent or of a parallel item: own folder, port, and test database; its creator removes it after the merge (D7)",
+      "location": "local folder (git worktree)",
+      "owner_role": "dev",
+      "source": "GIT"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "throughput",
+      "name": "Throughput",
+      "definition": "Number of flow items (story, bug, chore, spike, hotfix) that reached Done per iteration (a count, no size)",
+      "source": "S12",
+      "computed_by": "script",
+      "default": "on"
+    },
+    {
+      "id": "cycle_time",
+      "name": "Cycle time",
+      "definition": "Elapsed time from the first move to In progress to the move to Done",
+      "source": "S12",
+      "computed_by": "script",
+      "default": "on"
+    },
+    {
+      "id": "work_item_age",
+      "name": "Work item age",
+      "definition": "Elapsed time from the first move to In progress to now, for items not yet Done; the daily check names items older than one week",
+      "source": "S12",
+      "computed_by": "script",
+      "default": "on"
+    },
+    {
+      "id": "carried_over",
+      "name": "Carried-over items",
+      "definition": "Number of started items at the iteration end that move to the next iteration",
+      "source": "S9",
+      "computed_by": "script",
+      "default": "on"
+    },
+    {
+      "id": "deployment_frequency",
+      "name": "Deployment frequency",
+      "definition": "Number of deployments to production per iteration",
+      "source": "S15",
+      "computed_by": "script",
+      "default": "on"
+    },
+    {
+      "id": "change_fail_rate",
+      "name": "Change fail rate",
+      "definition": "Share of deployments that need immediate intervention (rollback or hotfix)",
+      "source": "S15",
+      "computed_by": "script",
+      "default": "on"
+    },
+    {
+      "id": "sle",
+      "name": "Service level expectation (offered)",
+      "definition": "Elapsed time with a probability from observed cycle times: the 85th percentile of the last 20 finished items (DESIGN minimum); before that, no probability",
+      "source": "S12",
+      "computed_by": "script",
+      "default": "offered"
+    },
+    {
+      "id": "littles_law_check",
+      "name": "Little's Law check (offered)",
+      "definition": "For one finished iteration: average WIP compared with average throughput x average cycle time; a large gap means the system was not stable (a question at E4, never a gate)",
+      "source": "S23",
+      "computed_by": "script",
+      "default": "offered"
+    },
+    {
+      "id": "review_wait",
+      "name": "Review wait (offered)",
+      "definition": "Elapsed time an item stays In review",
+      "source": "S22",
+      "computed_by": "script",
+      "default": "offered"
+    },
+    {
+      "id": "recovery_time",
+      "name": "Failed deployment recovery time (offered)",
+      "definition": "Time from a failed post-deploy check to a green check again, from release record times",
+      "source": "S15",
+      "computed_by": "script",
+      "default": "offered"
+    },
+    {
+      "id": "velocity",
+      "name": "Velocity (offered, off)",
+      "definition": "Sum of the estimates of the finished stories of an iteration; not a budget or a forecast; team-local",
+      "source": "S8",
+      "computed_by": "tracker",
+      "default": "offered"
+    }
+  ],
+  "tracker_map": {
+    "jira": {
+      "backlog": "Backlog (status category To Do)",
+      "refining": "Refining (custom status, category To Do)",
+      "ready": "Ready (custom status, category To Do)",
+      "in_progress": "In Progress (+ flag for blocked)",
+      "in_review": "In Review (In Progress category, custom)",
+      "merged": "Merged (In Progress category, custom)",
+      "done": "Done (Done category, right-most column)",
+      "removed": "Won't Do (Done category, resolution Won't do)"
+    },
+    "azure-devops": {
+      "backlog": "New (Basic process: To Do), board column Backlog",
+      "refining": "New (Basic: To Do) + tag spec:draft, board column Refining",
+      "ready": "Scrum process: Approved; Agile and Basic process: New (To Do) + tag spec:ready, board column Ready",
+      "in_progress": "Active (+ tag Blocked)",
+      "in_review": "Resolved + board column In review",
+      "merged": "Resolved + board column Merged",
+      "done": "Closed",
+      "removed": "Removed"
+    },
+    "github": {
+      "backlog": "Project field Status: Backlog",
+      "refining": "Project field Status: Refining",
+      "ready": "Project field Status: Ready",
+      "in_progress": "open + Project Status In progress (+ label blocked)",
+      "in_review": "open + Project Status In review",
+      "merged": "open + Project Status Merged (PR with Refs; 'Pull request merged' workflow off)",
+      "done": "closed as completed + Project Status Done",
+      "removed": "closed as not planned"
+    },
+    "gitlab": {
+      "backlog": "status Backlog (category To do)",
+      "refining": "status Refining (category To do)",
+      "ready": "status Ready (category To do)",
+      "in_progress": "status In progress (+ label blocked)",
+      "in_review": "status In review (In progress category)",
+      "merged": "status Merged (In progress category)",
+      "done": "status Done (closes the item)",
+      "removed": "status Won't do (Canceled category)"
+    },
+    "linear": {
+      "backlog": "Backlog (type backlog)",
+      "refining": "Refining (type backlog)",
+      "ready": "Ready (type unstarted)",
+      "in_progress": "In Progress (type started) (+ label blocked)",
+      "in_review": "In Review (type started)",
+      "merged": "Merged (type started; PR merged automation set to this status)",
+      "done": "Done (type completed)",
+      "removed": "Canceled (type canceled)"
+    },
+    "files": {
+      "backlog": "**Board:** backlog",
+      "refining": "**Board:** refining",
+      "ready": "**Board:** ready",
+      "in_progress": "**Board:** in-progress (+ **Assignee:** <person>, **Agent:** marker) (TEST-FIX: C12)",
+      "in_review": "**Board:** in-review",
+      "merged": "**Board:** merged",
+      "done": "**Board:** done",
+      "removed": "**Board:** removed",
+      "note": "key <prefix>-<n> in docs/backlog/; moves up to Ready on the default branch by PR, from T4 on the item branch; work-process:board reads the newest ## History row over the default branch and the open item branches (TEST-FIX: C12; DEFAULT)"
+    }
+  },
+  "plugin_map": [
+    {
+      "step": "E5",
+      "skill": "delivery-flow:flow",
+      "status": "new",
+      "note": "Intake, route, Grill 1 in the route message. When '## Process' names a process, flow and update-item call work-process:move for every status write; the two facts of '## Tracker' give way to the map of process.json (VAL-FIX: M6). Plan phase 1."
+    },
+    {
+      "step": "handover-ready",
+      "skill": "product-flow:refine",
+      "status": "change",
+      "note": "After the PO's own yes, call work-process:move (Jira option: stop after the label). readycheck.py per type."
+    },
+    {
+      "step": "E3",
+      "skill": "product-flow:refine",
+      "status": "exists",
+      "note": "One question message, then 'Is this item ready to build?' in its own message; only refine sets spec:ready."
+    },
+    {
+      "step": "handover-ready",
+      "skill": "product-flow:backlog-push",
+      "status": "change",
+      "note": "Push at H3 with rank, class, size; accept chore and spike types. Files mode: docs/backlog/<key>.md with the key scheme, not numbered files in the work folder (TEST-FIX: C12)."
+    },
+    {
+      "step": "B3",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "The one way to change a state: row check, hard check, comment template, ## History line."
+    },
+    {
+      "step": "B4",
+      "skill": "product-flow:user-story",
+      "status": "change",
+      "note": "Size test 'fits one week' from ## Process instead of 'one sprint'; backlogtree.py split check."
+    },
+    {
+      "step": "E1",
+      "skill": "work-process:cycle",
+      "status": "new",
+      "note": "Mode plan: candidates in rank, team forecast, iteration record. (ALIGN: G7)"
+    },
+    {
+      "step": "T4",
+      "skill": "dev-flow:build",
+      "status": "change",
+      "note": "Take the next item by the pull order when no key is given; agent marker; plan gate after the design approvals. MISSING today: a spike route (build covers story, bug, task, chore; build SKILL.md:3); add a spike mode, until then the light form in the session (TEST-FIX: C7). Answer sheet only for H7 (TEST-FIX: C11)."
+    },
+    {
+      "step": "T4",
+      "skill": "dev-team:deliver-story",
+      "status": "exists",
+      "note": "Team mode for large items (G1, G2)."
+    },
+    {
+      "step": "E8",
+      "skill": "ux-design:ux-design",
+      "status": "exists",
+      "note": "Design spec, mockups, Approved: line."
+    },
+    {
+      "step": "T5",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Blocked flag with BLOCKED facts."
+    },
+    {
+      "step": "T6",
+      "skill": "dev-flow:build",
+      "status": "exists",
+      "note": "Final gate scripts; build opens no PR."
+    },
+    {
+      "step": "T6",
+      "skill": "delivery-flow:flow",
+      "status": "new",
+      "note": "Final gate question (mode ask) and the PR with Refs."
+    },
+    {
+      "step": "T7",
+      "skill": "dev-flow:review-comments",
+      "status": "exists",
+      "note": "Review comments with the round cap; a product question goes to H9."
+    },
+    {
+      "step": "T8",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Reads the merged state from the git host."
+    },
+    {
+      "step": "T9",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Solo row; agent-review job written by work-process:process-setup."
+    },
+    {
+      "step": "T10",
+      "skill": "delivery-flow:prepare-release",
+      "status": "new",
+      "note": "Release record, Go, post-deploy check, RESULTS. Plan phase 4."
+    },
+    {
+      "step": "T10",
+      "skill": "dev-docs:doc-changelog",
+      "status": "exists",
+      "note": "Release note text."
+    },
+    {
+      "step": "T11",
+      "skill": "delivery-flow:flow",
+      "status": "new",
+      "note": "pathcheck.py and flowstate.py check --final."
+    },
+    {
+      "step": "T12",
+      "skill": "delivery-flow:prepare-release",
+      "status": "new",
+      "note": "Rollback record; follow-up drafted by product-flow:bug-item. Refuses a Go while a T12 item has no merged follow-up (TEST-FIX: C6)."
+    },
+    {
+      "step": "T13",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Requires the linked revert chore."
+    },
+    {
+      "step": "T14",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Removes spec:ready."
+    },
+    {
+      "step": "T15",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "DECISION template."
+    },
+    {
+      "step": "T16",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Hotfix end by the incident owner."
+    },
+    {
+      "step": "T17",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Reads closed-not-merged."
+    },
+    {
+      "step": "B6",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Removes spec:ready."
+    },
+    {
+      "step": "B7",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "DECISION template."
+    },
+    {
+      "step": "T20",
+      "skill": "product-flow:bug-item",
+      "status": "change",
+      "note": "Hotfix form; the incident owner approves."
+    },
+    {
+      "step": "T21",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "DECISION by the incident owner."
+    },
+    {
+      "step": "T22",
+      "skill": "work-process:move",
+      "status": "new",
+      "note": "Parent roll-up."
+    },
+    {
+      "step": "T23",
+      "skill": "work-process:cycle",
+      "status": "new",
+      "note": "Mode review lists parents with no open child. (ALIGN: G7)"
+    },
+    {
+      "step": "E2",
+      "skill": "work-process:board",
+      "status": "new",
+      "note": "Daily deviation list and move audit. (ALIGN: G7)"
+    },
+    {
+      "step": "E4",
+      "skill": "work-process:cycle",
+      "status": "new",
+      "note": "Mode review and retro; flowmetrics.py for the 6 core metrics. (ALIGN: G7)"
+    },
+    {
+      "step": "E6",
+      "skill": "delivery-flow:prepare-release",
+      "status": "new",
+      "note": "Option B of the plan."
+    },
+    {
+      "step": "E7",
+      "skill": "delivery-flow:operate",
+      "status": "new",
+      "note": "Learn after release. Plan phase 6."
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SC1",
+      "title": "Normal path: a small story",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC2",
+      "title": "Blocked item: the flag is set and cleared, the item keeps its place",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T5",
+        "T5",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC3",
+      "title": "Bug found during the work: a new bug item, added to the iteration with 'PO informed'",
+      "item_type": "bug",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC4",
+      "title": "Too big at refinement: split",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "B4"
+      ],
+      "expect": "removed",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC5",
+      "title": "Too big found during the work: back to the PO, then split",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T14",
+        "B4"
+      ],
+      "expect": "removed",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC6",
+      "title": "Rejected review",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T7",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC7",
+      "title": "Expedite hotfix",
+      "item_type": "hotfix",
+      "path": [
+        "T20",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done"
+    },
+    {
+      "id": "SC8",
+      "title": "Removed from the backlog",
+      "item_type": "story",
+      "path": [
+        "B3"
+      ],
+      "expect": "removed",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC9",
+      "title": "Agent work that a person must approve: chore built by an agent; H10, H11, H12",
+      "item_type": "chore",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC10",
+      "title": "Failed post-deploy check: rollback, linked follow-up, next Go",
+      "item_type": "bug",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T12",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC11",
+      "title": "Spike: decision merged, nothing to deploy",
+      "item_type": "spike",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T11"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC12",
+      "title": "Solo developer",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T9",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC13",
+      "title": "Feature parent",
+      "item_type": "feature",
+      "path": [
+        "B1",
+        "T22",
+        "T23"
+      ],
+      "expect": "done"
+    },
+    {
+      "id": "SC14",
+      "title": "Not released: revert chore linked",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T13"
+      ],
+      "expect": "removed",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC15",
+      "title": "Hotfix mitigated by rollback without a code change",
+      "item_type": "hotfix",
+      "path": [
+        "T20",
+        "T16"
+      ],
+      "expect": "removed"
+    },
+    {
+      "id": "SC16",
+      "title": "Not an incident",
+      "item_type": "hotfix",
+      "path": [
+        "T21"
+      ],
+      "expect": "removed"
+    },
+    {
+      "id": "SC17",
+      "title": "PR closed without a merge",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T17"
+      ],
+      "expect": "backlog",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC18",
+      "title": "The PO stops a started item",
+      "item_type": "bug",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T15"
+      ],
+      "expect": "backlog",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC19",
+      "title": "The PO parks a ready item after a rule change",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "B6"
+      ],
+      "expect": "backlog",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC20",
+      "title": "TEST C9: PO absent at H3; the deputy answers; later the PO is back",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC21",
+      "title": "TEST C10: In progress full; urgent fixed-date item added at H3; PO stops a started item to make room",
+      "item_type": "bug",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T15"
+      ],
+      "expect": "backlog",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC22",
+      "title": "TEST C11: agent run at night with an answer sheet for H7; stops at H10; PR next morning",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T7",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC23",
+      "title": "TEST C12: files-only tracker, chore",
+      "item_type": "chore",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    },
+    {
+      "id": "SC24",
+      "title": "TEST C13: iteration ends; started item carried over, then done in the next iteration",
+      "item_type": "story",
+      "path": [
+        "B1",
+        "handover-ready",
+        "T4",
+        "T6",
+        "T7",
+        "T6",
+        "T8",
+        "T10"
+      ],
+      "expect": "done",
+      "align": "ALIGN: handover"
+    }
+  ],
+  "human_stops": [
+    {
+      "id": "H1",
+      "steps": [
+        "E5"
+      ],
+      "person": "po",
+      "sees": "route line + Grill 1 round 1 (at most 5 questions, each with a recommended answer); full depth (feature, epic): the G1 line 'Is this the goal?'",
+      "decides": "'ok' | answers | 'skip' | 'stop'",
+      "proof": "typed text, UserPromptSubmit hook decisionlog.py",
+      "strength": "SOFT",
+      "applies": "each item when Grill 1 is on (not hotfix); replaces a separate intake accept (VAL-FIX: M5)",
+      "common": "P1",
+      "common_ref": "../common/backlog-process.md section 10 (P1)"
+    },
+    {
+      "id": "H2",
+      "steps": [
+        "E3",
+        "B1",
+        "handover-ready"
+      ],
+      "person": "po",
+      "sees": "one message with the open questions of refine (and Grill 1 round 2 gaps)",
+      "decides": "answers | ok",
+      "proof": "typed text",
+      "strength": "SOFT",
+      "applies": "only with a gap",
+      "common": "P2",
+      "common_ref": "../common/backlog-process.md section 10 (P2)"
+    },
+    {
+      "id": "H3",
+      "steps": [
+        "B1",
+        "handover-ready",
+        "B4"
+      ],
+      "person": "po",
+      "sees": "exact item text; diff to the last version; readycheck.py result; size call",
+      "decides": "'ready <key>' (and push) | 'change' | 'split' | 'park' | add to the current iteration (TEST-FIX: C3, C10)",
+      "proof": "typed text in its own message; Jira option: the PO's own transition under a PO-group condition",
+      "strength": "SOFT; HARD with the Jira option",
+      "applies": "every item except hotfix",
+      "common": "P3",
+      "common_ref": "../common/handover.md section 7 (P3)"
+    },
+    {
+      "id": "H4",
+      "steps": [
+        "E1"
+      ],
+      "person": "po",
+      "sees": "candidates in rank with size call and How line; review capacity; carried-over items; the team's forecast",
+      "decides": "'commit <keys>': rank (PO) and selection (Developers)",
+      "proof": "iteration record merged by a PR that another person approves",
+      "strength": "HARD with branch protection; SOFT in solo mode",
+      "applies": "once per iteration",
+      "common": "P4"
+    },
+    {
+      "id": "H5",
+      "steps": [
+        "E8"
+      ],
+      "person": "designer",
+      "sees": "mockups of each state, design spec",
+      "decides": "'design <key>' (Approved) | 'change' (at most 2 rounds)",
+      "proof": "typed text; ux-design.md is in the PR (H11)",
+      "strength": "SOFT, covered by H11",
+      "applies": "UI work only",
+      "common": "P6"
+    },
+    {
+      "id": "H6",
+      "steps": [
+        "E8"
+      ],
+      "person": "tech_lead",
+      "sees": "arch.md options and ADR draft",
+      "decides": "'design <key>' (Accepted) | 'change'",
+      "proof": "typed text; arch.md is in the PR (H11)",
+      "strength": "SOFT, covered by H11",
+      "applies": "architecture signal only",
+      "common": "P7"
+    },
+    {
+      "id": "H7",
+      "steps": [
+        "T4"
+      ],
+      "person": "dev",
+      "sees": "Grill 2 (at most 3 questions) with the scenario list (small); plan.md summary (medium, large); runs after H5 and H6",
+      "decides": "'ok' | 'change' | 'return' (T14)",
+      "proof": "typed text; or an answer sheet that the named Developer committed before an unattended run (TEST-FIX: C11)",
+      "strength": "SOFT",
+      "applies": "small, medium, large; not patch, not spike; team mode: G1 of deliver-story",
+      "common": "P5"
+    },
+    {
+      "id": "H8",
+      "steps": [
+        "T4"
+      ],
+      "person": "dev",
+      "sees": "the locked test file and scenarios of one high-risk rule (build references/spec.md:55)",
+      "decides": "'Does this test say what rule R<n> means?' yes | change",
+      "proof": "typed text",
+      "strength": "SOFT",
+      "applies": "high-risk rules only (exists today); never answered by an answer sheet (TEST-FIX: C11)",
+      "common": "P8"
+    },
+    {
+      "id": "H9",
+      "steps": [
+        "T4",
+        "T7"
+      ],
+      "person": "po",
+      "sees": "a product question or a spec change found during the build or in a PR comment (po-questions.md; build SKILL.md:58)",
+      "decides": "answer | accept the change (the item may go back by T14)",
+      "proof": "PO's typed answer or the PO's tracker comment",
+      "strength": "SOFT",
+      "applies": "only when it arises (exists today); never answered by an answer sheet (TEST-FIX: C11)",
+      "common": "P2 in the build"
+    },
+    {
+      "id": "H10",
+      "steps": [
+        "T6"
+      ],
+      "person": "dev",
+      "sees": "final report (at most 250 words): tests, checks, review result, risk, undo",
+      "decides": "'pr <key>' | 'change' | 'return' (T14)",
+      "proof": "typed text",
+      "strength": "SOFT, followed by H11",
+      "applies": "mode 'Final gate: ask' (plan default); none in mode 'pr' (Q4); team mode: G2; never answered by an answer sheet (TEST-FIX: C11)",
+      "common": "P9"
+    },
+    {
+      "id": "H11",
+      "steps": [
+        "T7",
+        "T8"
+      ],
+      "person": "reviewer",
+      "sees": "PR diff; Testing, Risk, How to undo; CI; review.md",
+      "decides": "approve | request changes | close",
+      "proof": "PR approval by a non-author, enforced by the git host",
+      "strength": "HARD on GitLab; HARD on GitHub and Azure DevOps after the setup test, SOFT until then",
+      "applies": "every item; solo mode: the agent-review check instead; never answered by an answer sheet (TEST-FIX: C11)",
+      "common": "P10"
+    },
+    {
+      "id": "H12",
+      "steps": [
+        "T10",
+        "T11",
+        "T12",
+        "E6"
+      ],
+      "person": "release_approver",
+      "sees": "release record: scope with keys, notes, rollback steps, post-deploy check; for T11 the no-deploy reason",
+      "decides": "'go' | 'no-go' | 'rollback <key> [revert]'",
+      "proof": "environment approval in the CI system",
+      "strength": "HARD with a pipeline; SOFT in mode prepare",
+      "applies": "once per release; once per hotfix; never answered by an answer sheet (TEST-FIX: C11)",
+      "common": "P11"
+    },
+    {
+      "id": "H13",
+      "steps": [
+        "T16",
+        "T20",
+        "T21"
+      ],
+      "person": "incident_owner",
+      "sees": "incident facts, last deploy diff, rollback option",
+      "decides": "'expedite <key>' (fix forward) | 'rollback' | 'route fix' (not an incident) | 'remove'",
+      "proof": "typed text; H11 and H12 stay HARD",
+      "strength": "SOFT",
+      "applies": "hotfix only",
+      "common": "P12"
+    },
+    {
+      "id": "H14",
+      "steps": [
+        "E4",
+        "T23"
+      ],
+      "person": "po",
+      "sees": "done and released items, carried-over items, 6 core metrics, feedback drafts, parents with no open child",
+      "decides": "outcome line | new items (never a reopen) | close a parent",
+      "proof": "iteration record merged by PR",
+      "strength": "HARD with branch protection; SOFT in solo mode",
+      "applies": "once per iteration",
+      "common": "P13"
+    },
+    {
+      "id": "H15",
+      "steps": [
+        "E4"
+      ],
+      "person": "team",
+      "sees": "data pack: cycle time, carried-over, rework rounds, rollbacks, escaped bugs",
+      "decides": "1 to 3 actions | a process change",
+      "proof": "process change merged by PR with CODEOWNERS",
+      "strength": "HARD with CODEOWNERS",
+      "applies": "once per iteration",
+      "common": "P13"
+    },
+    {
+      "id": "H16",
+      "steps": [
+        "B3",
+        "T13",
+        "T15",
+        "T17",
+        "B6",
+        "B7"
+      ],
+      "person": "po",
+      "sees": "item, reason, work done so far",
+      "decides": "'park' | 'remove <key> <reason>'",
+      "proof": "typed text; work-process:board lists the actor",
+      "strength": "SOFT",
+      "applies": "on demand",
+      "common": "P14"
+    },
+    {
+      "id": "H17",
+      "steps": [
+        "E7"
+      ],
+      "person": "po",
+      "sees": "Learn findings with the measure read",
+      "decides": "which findings become items",
+      "proof": "typed text",
+      "strength": "SOFT",
+      "applies": "after a release with a measure; incident owner for a postmortem",
+      "common": "P15"
+    },
+    {
+      "id": "H18",
+      "steps": [
+        "E6",
+        "T10"
+      ],
+      "person": "release_approver",
+      "sees": "the RESULTS drafts of the release",
+      "decides": "'yes' (post) | 'change' | 'no' (by name)",
+      "proof": "typed text",
+      "strength": "SOFT",
+      "applies": "'Tracker posts: ask': once per release",
+      "common": "P11 posts"
+    }
+  ],
+  "wip_rule": {
+    "caps": {
+      "in_progress": "number of Developers (blocked items keep their place and count)",
+      "in_review": "number of reviewers; solo mode: 1 (TEST-FIX: C8, DEFAULT)"
+    },
+    "source": "S18 S22",
+    "note": "VAL-FIX: B1: caps from capacity only; no Little's Law derivation",
+    "return_rule": "T6 for the same PR after T7 is a return, never refused; In review may pass its cap by that item until the next merge (TEST-FIX: C4)",
+    "expedite": "max 1 hotfix; it may pass the In progress and the In review cap; a second incident waits or is mitigated by rollback; a start at once only with 'expedite <key> over <first key>' (ALIGN: L3; TEST-FIX: C5, C10; DEFAULT)",
+    "urgent_not_incident": "PO adds it to the iteration at H3 with a due date; it takes the next free place; the PO may stop a started item (T15) to make room; the cap is never raised (TEST-FIX: C10)"
+  },
+  "size_rule": {
+    "best_guess": "an item fits one week (DORA week, no probability)",
+    "source": "S19",
+    "sle": "offered: 85th percentile of the last 20 finished items (DESIGN minimum)"
+  },
+  "test_fixes": [
+    {
+      "id": "C3",
+      "fix": "mid-iteration add rule at H3; branch and work folder stay after T14"
+    },
+    {
+      "id": "C4",
+      "fix": "T6 after T7 is a return, never refused by the In review cap"
+    },
+    {
+      "id": "C5",
+      "fix": "Backlog Route 3 for a hotfix; hotfix passes the In review cap"
+    },
+    {
+      "id": "C6",
+      "fix": "after a rollback: follow-up fixed date in the iteration; no Go before the fix merges; revert after 2 working days (DEFAULT)"
+    },
+    {
+      "id": "C7",
+      "fix": "spike output spike.md (+ ADR); MISSING spike route in dev-flow:build"
+    },
+    {
+      "id": "C8",
+      "fix": "solo In review cap 1 (DEFAULT)"
+    },
+    {
+      "id": "C9",
+      "fix": "PO deputy; without one PO stops wait and E1 keeps the rank (DEFAULT)"
+    },
+    {
+      "id": "C10",
+      "fix": "urgent non-incident work via H3 add and T15; second incident waits (DEFAULT)"
+    },
+    {
+      "id": "C11",
+      "fix": "answer sheet counts only for H7, committed by the named Developer"
+    },
+    {
+      "id": "C12",
+      "fix": "Assignee line, key scheme, where moves are committed (DEFAULT)"
+    },
+    {
+      "id": "C13",
+      "fix": "clear the iteration field before the tracker close on every tracker; carry-over (DEFAULT, Q2)"
+    }
+  ],
+  "common": {
+    "file": "../common/common.md",
+    "date": "2026-12-19",
+    "machine_file": ".claude/process.json",
+    "section": "## Process",
+    "board_line": "**Board:** <the files entry of tracker_map for the state>; **Status:** keeps spec:draft or spec:ready",
+    "files_mode": {
+      "item_file": "docs/backlog/<key>.md",
+      "rank": "docs/backlog/order.md"
+    },
+    "folders": {
+      "hook_scripts": ".claude/hooks/",
+      "ci_scripts": ".dev-flow/",
+      "data_git_ignored": ".work-process/ (decisions.jsonl, board.json, move-token.json)"
+    },
+    "proof": {
+      "A1_typed_text_UserPromptSubmit": "SOFT",
+      "A2_host_approval_by_a_non_author": "HARD after the read-back and the dry-run test, else SOFT",
+      "A3_tracker_action_by_own_account": "HARD only with a server condition (Jira) or a separate bot account plus actorcheck.py, else SOFT",
+      "A4_AskUserQuestion": "SOFT"
+    },
+    "hooks": {
+      "on_failure_block": "workguard.py (PreToolUse project hook) only",
+      "fail_open": [
+        "decisionlog.py",
+        "configguard.py",
+        "SessionStart board brief (plugin hook)"
+      ],
+      "min_version": "2.1.295"
+    },
+    "sle": {
+      "rule": "85th percentile of at least 20 finished items, else a labelled best guess; no throughput question",
+      "littles_law": "measurement check after a finished period only; a gap above 20% is a review question"
+    },
+    "post_deploy_failure": "rollback by the pipeline or a person; the item keeps its last state before Done with the flag rolled back and a new linked bug fixes the cause; with a merged revert (or nothing merged) the item goes to Removed (rule D)",
+    "solo": "required checks plus the required check agent-review, own merge, the Go as the human check, Release mode prepare, Prevent self-review off (rule E)",
+    "tracker_posts_default": "ask",
+    "decision_words": [
+      "ok",
+      "yes",
+      "no",
+      "skip",
+      "change",
+      "stop",
+      "route",
+      "ready",
+      "split",
+      "park",
+      "commit",
+      "design",
+      "return",
+      "putback",
+      "pr",
+      "go",
+      "no-go",
+      "rollback",
+      "expedite",
+      "remove",
+      "verdict",
+      "accept"
+    ],
+    "item_types": {
+      "story": "board item",
+      "bug": "board item",
+      "chore": "board item",
+      "spike": "board item (T11 no deploy)",
+      "hotfix": "expedite, T20",
+      "feature": "parent item with roll-up (T22, T23)",
+      "epic": "parent item with roll-up (T22, T23)"
+    },
+    "stop_count_rule": "small story: P1, P3, P5, P9, P10 per item; batched P4 per iteration and P11 per release; +P2 with a gap, +P6 with UI work",
+    "skills": [
+      "work-process:process-setup",
+      "work-process:move",
+      "work-process:board",
+      "work-process:cycle (modes plan, review, retro)"
+    ],
+    "alignment": [
+      {
+        "rule": "A3, A8, A9, A10",
+        "change": "row (c) names the bot-account case; marks on the answer sheet and deputy rules (they were here already)"
+      },
+      {
+        "rule": "B2, B3, B4, B9",
+        "change": "the optional move guard is the project hook workguard.py; with process.json missing it exits 2 (was: exits 0 as a plugin hook); the SessionStart brief is the plugin hook; script folders"
+      },
+      {
+        "rule": "C9",
+        "change": "no change: no SLE by default, a labelled best guess for size"
+      },
+      {
+        "rule": "D1-D6",
+        "change": "no rule change: T12 (flag, same state) and T13 (revert) are the common rule; decision word rollback <key> revert added"
+      },
+      {
+        "rule": "E1-E6",
+        "change": "the solo paragraph is the common solo path"
+      },
+      {
+        "rule": "F1-F4",
+        "change": "posts default ask (already so)"
+      },
+      {
+        "rule": "G7, G8",
+        "change": "names: board-check -> work-process:board; iteration -> work-process:cycle; recorder -> decisionlog.py"
+      },
+      {
+        "rule": "H",
+        "change": "decision words in the stop table and human_stops"
+      },
+      {
+        "rule": "J1-J4",
+        "change": "stop table 2.7 has the common ids in the first column; header \"Proof\""
+      },
+      {
+        "rule": "L3",
+        "change": "second incident: waits, or expedite <key> over <first key> (was: no override)"
+      },
+      {
+        "rule": "K3, K4",
+        "change": "an item handed over from autonomous starts at the start state with its records; stops with an A2 record by a person with the role are not asked again"
+      },
+      {
+        "rule": "handover",
+        "change": "the shared front: states backlog, refining, ready; transitions B1-B7 and handover-ready; T14: in_progress->backlog => in_progress->refining; T22: ready->in_progress => refining->in_progress; artifacts replaced by the shared ones: comment_split -> bl_decision"
+      }
+    ],
+    "handover": "one transition handover-ready (Refining -> Ready for development) with the contract of ../common/handover.md section 2; the same in the 5 processes"
+  },
+  "backlog_process": {
+    "file": "../common/backlog-process.md",
+    "handover_file": "../common/handover.md",
+    "roles_file": "../common/roles.md",
+    "date": "2026-12-19",
+    "mark": "ALIGN: handover",
+    "rule": "This process uses the backlog process and the hand-over unchanged. Its own part starts at the pull.",
+    "mode": "one | po-ba (set at setup; it changes no state, no transition, and no check)",
+    "amigos": "agents | people",
+    "states": [
+      "backlog",
+      "refining",
+      "ready"
+    ],
+    "transitions": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "handover-ready",
+      "B5",
+      "B6",
+      "B7"
+    ],
+    "handover": "handover-ready",
+    "numbers": {
+      "refining_limit": 3,
+      "ready_maximum": null,
+      "order_point": null,
+      "stale_limit_working_days": null
+    },
+    "pull": {
+      "event": "E1 Iteration planning (iteration field), then the pull of a Developer",
+      "transitions": [
+        "T4"
+      ],
+      "who": "the PO orders; the Developers select",
+      "commitment_point": "first In progress",
+      "stop": "P4 batched"
+    },
+    "handback": [
+      "T14"
+    ],
+    "expedite": "T20",
+    "replaced": {
+      "T1": "B1 + handover-ready",
+      "T2": "B3",
+      "T3": "B1 + B4",
+      "T18": "B6",
+      "T19": "B7"
+    },
+    "role_map": {
+      "po": "product-owner",
+      "dev": "software-engineer",
+      "reviewer": "software-engineer (reviewer hat)",
+      "release_approver": "release-manager",
+      "incident_owner": "sre (incident owner hat)",
+      "designer": "ux-designer",
+      "tech_lead": "tech-lead",
+      "team": "all people of the team; the facilitator has the flow-lead hat",
+      "agent": "agent"
+    },
+    "role_ids_renamed": {},
+    "replaced_artifacts": {
+      "comment_split": "bl_decision"
+    }
+  }
+}
